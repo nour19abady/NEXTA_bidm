@@ -1,0 +1,104 @@
+{
+  "scope": {
+    "orders": 96203,
+    "late_rate": 0.0813,
+    "period": "2017-01-01 to 2018-08-31"
+  },
+  "hypothesis": {
+    "avg_review_late": 2.57,
+    "avg_review_on_time": 4.29,
+    "bad_review_late": 0.541,
+    "bad_review_on_time": 0.092,
+    "mann_whitney_p": "<0.001"
+  },
+  "classification": {
+    "best_model": "Gradient Boosting",
+    "threshold_f1": 0.68,
+    "precision": 0.308,
+    "recall": 0.453,
+    "f1": 0.367,
+    "roc_auc": 0.796,
+    "pr_auc": 0.31,
+    "time_based_roc_auc": 0.712,
+    "top_features": [
+      "purchase_month",
+      "est_days",
+      "customer_state",
+      "max_distance_km",
+      "seller_hist_late_rate"
+    ],
+    "top20pct_risk_share_of_late_orders": 0.586
+  },
+  "clustering": {
+    "algorithm": "K-Means",
+    "k": 3,
+    "silhouette": 0.265,
+    "davies_bouldin": 1.201,
+    "sellers_clustered": 1218
+  },
+  "seller_segments": [
+    {
+      "segment": "Problem sellers (act now)",
+      "sellers": 271,
+      "orders": 8224,
+      "late_rate": 0.166,
+      "avg_review_score": 3.839
+    },
+    {
+      "segment": "Volume leaders",
+      "sellers": 358,
+      "orders": 67630,
+      "late_rate": 0.073,
+      "avg_review_score": 4.174
+    },
+    {
+      "segment": "Reliable performers",
+      "sellers": 589,
+      "orders": 14384,
+      "late_rate": 0.045,
+      "avg_review_score": 4.367
+    }
+  ],
+  "risk_bands": [
+    {
+      "risk_band": "Low (bottom 50%)",
+      "orders": 9620,
+      "real_late_rate": 0.023,
+      "late_orders": 221,
+      "share_of_all_late_orders": 0.141,
+      "lift_vs_average": 0.283
+    },
+    {
+      "risk_band": "Medium (50-80%)",
+      "orders": 5772,
+      "real_late_rate": 0.074,
+      "late_orders": 426,
+      "share_of_all_late_orders": 0.272,
+      "lift_vs_average": 0.908
+    },
+    {
+      "risk_band": "High (80-90%)",
+      "orders": 1924,
+      "real_late_rate": 0.148,
+      "late_orders": 285,
+      "share_of_all_late_orders": 0.182,
+      "lift_vs_average": 1.822
+    },
+    {
+      "risk_band": "Very high (90-95%)",
+      "orders": 962,
+      "real_late_rate": 0.255,
+      "late_orders": 245,
+      "share_of_all_late_orders": 0.157,
+      "lift_vs_average": 3.133
+    },
+    {
+      "risk_band": "Critical (top 5%)",
+      "orders": 963,
+      "real_late_rate": 0.402,
+      "late_orders": 387,
+      "share_of_all_late_orders": 0.247,
+      "lift_vs_average": 4.944
+    }
+  ]
+}

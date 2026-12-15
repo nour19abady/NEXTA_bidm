@@ -1,0 +1,1219 @@
+seller_key,state,orders,revenue,avg_delivery_days,late_rate,avg_review_score,bad_review_rate,segment
+2,SP,39,11413.17,8.744,0.051,4.641,0.026,Reliable performers
+7,PE,34,3644.25,11.088,0.0,4.559,0.059,Reliable performers
+8,SP,29,3916.7,11.034,0.034,4.414,0.069,Reliable performers
+9,SP,16,562.46,4.562,0.188,4.625,0.0,Reliable performers
+10,PR,184,73185.62,15.375,0.076,4.322,0.109,Volume leaders
+13,SP,33,4534.34,9.424,0.03,4.281,0.094,Reliable performers
+18,DF,30,2066.8,12.4,0.133,4.467,0.067,Reliable performers
+19,BA,13,1320.7,13.154,0.077,3.769,0.077,Problem sellers (act now)
+23,SP,24,4743.58,11.667,0.083,4.542,0.083,Reliable performers
+24,SP,86,4335.8,8.57,0.058,4.535,0.035,Volume leaders
+26,MG,45,2607.8,28.289,0.289,3.273,0.341,Problem sellers (act now)
+28,SP,59,1925.19,8.39,0.051,4.695,0.017,Reliable performers
+29,SP,19,2864.4,13.211,0.053,3.947,0.211,Reliable performers
+30,SP,44,3548.09,12.909,0.136,4.326,0.093,Volume leaders
+34,SP,51,1349.5,7.255,0.059,4.725,0.02,Reliable performers
+35,MG,10,871.8,7.1,0.0,4.3,0.1,Reliable performers
+36,SP,76,13356.53,14.0,0.053,4.093,0.08,Volume leaders
+40,SP,24,1626.08,10.458,0.0,4.625,0.042,Reliable performers
+41,DF,20,1718.3,13.35,0.1,4.1,0.15,Problem sellers (act now)
+42,DF,13,442.7,14.385,0.0,4.385,0.077,Reliable performers
+47,MG,91,21464.56,20.736,0.066,3.385,0.319,Problem sellers (act now)
+49,MG,12,2871.65,15.917,0.0,4.25,0.167,Reliable performers
+52,SP,22,9217.9,18.955,0.136,3.25,0.4,Problem sellers (act now)
+53,SP,60,3006.2,10.3,0.05,4.2,0.133,Volume leaders
+54,SC,40,4154.79,17.075,0.275,3.75,0.225,Problem sellers (act now)
+56,RJ,10,250.0,11.4,0.1,3.6,0.3,Problem sellers (act now)
+58,RJ,14,745.0,13.857,0.071,4.0,0.154,Problem sellers (act now)
+62,SP,21,5361.19,10.619,0.0,4.619,0.048,Reliable performers
+63,SP,42,2078.74,8.738,0.071,4.238,0.095,Reliable performers
+64,SP,22,3013.78,6.318,0.091,3.773,0.182,Reliable performers
+65,SP,40,2999.39,13.35,0.15,3.925,0.15,Problem sellers (act now)
+67,PR,34,4538.9,7.176,0.0,4.324,0.088,Reliable performers
+68,SP,157,24930.24,12.045,0.127,4.217,0.14,Volume leaders
+69,SP,318,165406.78,10.818,0.057,4.363,0.082,Volume leaders
+72,SP,312,9538.6,12.974,0.087,3.984,0.158,Volume leaders
+74,MG,332,34094.97,10.861,0.048,4.431,0.066,Volume leaders
+77,SP,99,4699.35,15.091,0.141,3.439,0.306,Problem sellers (act now)
+78,SP,127,6903.36,8.079,0.031,4.268,0.102,Volume leaders
+82,SP,21,1837.0,9.476,0.143,4.105,0.158,Reliable performers
+83,SP,17,11702.1,11.706,0.059,4.294,0.118,Reliable performers
+84,SP,81,9080.8,11.568,0.049,4.2,0.175,Volume leaders
+85,SP,38,2012.49,11.737,0.053,4.053,0.184,Reliable performers
+86,SP,56,18106.9,9.339,0.071,4.429,0.054,Reliable performers
+87,SC,160,13088.36,11.744,0.044,4.283,0.113,Volume leaders
+88,SP,13,2470.9,7.846,0.0,4.615,0.0,Reliable performers
+90,RJ,49,17000.0,13.878,0.163,3.958,0.167,Problem sellers (act now)
+94,RJ,17,399.0,12.765,0.059,3.176,0.294,Problem sellers (act now)
+96,SP,16,1038.7,7.75,0.0,4.125,0.062,Reliable performers
+97,SP,11,1146.88,5.727,0.091,4.909,0.0,Reliable performers
+98,SP,59,5108.0,10.203,0.034,4.508,0.017,Reliable performers
+100,MG,31,3424.2,11.613,0.097,4.032,0.194,Reliable performers
+102,RJ,10,7352.04,9.4,0.0,4.6,0.1,Reliable performers
+106,SP,81,4186.37,11.099,0.025,4.457,0.074,Volume leaders
+113,SP,39,2223.0,9.051,0.051,4.359,0.103,Reliable performers
+116,MG,174,17031.98,12.718,0.057,4.105,0.122,Volume leaders
+117,SP,269,54735.55,10.204,0.026,4.327,0.09,Volume leaders
+120,SP,19,1878.58,7.316,0.053,4.263,0.105,Reliable performers
+121,DF,142,18421.54,12.718,0.035,3.745,0.206,Volume leaders
+123,SP,10,293.2,13.7,0.1,3.5,0.3,Problem sellers (act now)
+127,SP,90,9245.47,9.244,0.044,4.411,0.1,Volume leaders
+128,MT,36,4117.0,16.361,0.083,3.722,0.167,Problem sellers (act now)
+130,SP,19,8142.33,13.211,0.105,4.105,0.158,Problem sellers (act now)
+131,SP,16,5003.84,10.938,0.188,3.375,0.375,Problem sellers (act now)
+133,PR,10,1349.1,10.3,0.0,4.2,0.1,Reliable performers
+135,SP,18,381.73,4.889,0.111,4.278,0.056,Reliable performers
+136,SP,41,10827.02,15.61,0.098,3.707,0.268,Problem sellers (act now)
+139,SP,31,12648.46,9.355,0.032,3.806,0.194,Reliable performers
+140,RS,22,3446.9,11.318,0.045,4.591,0.0,Reliable performers
+150,SP,43,7753.96,12.372,0.163,4.214,0.095,Problem sellers (act now)
+153,SP,27,1529.13,9.222,0.037,4.444,0.037,Reliable performers
+154,SP,45,4526.37,10.4,0.133,4.356,0.067,Reliable performers
+155,GO,10,1393.21,12.4,0.0,4.4,0.0,Reliable performers
+160,PR,30,3883.05,9.167,0.033,4.833,0.033,Reliable performers
+162,SP,28,6101.0,13.321,0.107,3.857,0.143,Problem sellers (act now)
+164,SP,25,799.84,7.76,0.08,4.16,0.08,Reliable performers
+168,MG,117,15404.0,10.299,0.017,3.647,0.25,Volume leaders
+171,SP,24,1693.36,6.208,0.042,4.739,0.0,Reliable performers
+172,SP,30,4014.81,13.433,0.2,4.241,0.138,Problem sellers (act now)
+174,SP,301,15827.57,10.714,0.063,4.487,0.07,Volume leaders
+181,RJ,29,3660.08,12.069,0.069,4.172,0.138,Reliable performers
+185,SC,102,9095.35,11.735,0.029,4.078,0.127,Volume leaders
+188,RS,11,1121.18,11.909,0.0,4.545,0.091,Reliable performers
+193,SP,73,13602.72,11.274,0.041,3.89,0.151,Volume leaders
+194,SC,13,2241.0,19.308,0.231,3.923,0.154,Problem sellers (act now)
+196,SP,28,5345.6,11.964,0.036,4.111,0.074,Reliable performers
+197,SP,13,803.87,9.077,0.077,4.667,0.0,Reliable performers
+201,SC,202,36795.4,15.267,0.05,4.06,0.144,Volume leaders
+203,SP,43,3955.7,9.116,0.023,4.209,0.093,Reliable performers
+204,PB,14,13848.61,15.929,0.143,3.692,0.308,Problem sellers (act now)
+206,MG,94,9498.3,15.543,0.117,4.202,0.106,Volume leaders
+209,SP,29,4469.04,12.172,0.103,4.107,0.107,Reliable performers
+210,GO,11,761.0,13.0,0.182,3.818,0.273,Problem sellers (act now)
+213,SP,27,2140.4,8.63,0.0,3.963,0.148,Reliable performers
+227,SP,60,2649.4,11.35,0.083,4.19,0.138,Volume leaders
+233,SP,15,1816.55,14.467,0.133,3.467,0.4,Problem sellers (act now)
+235,SP,89,12107.4,9.787,0.067,4.318,0.068,Volume leaders
+240,SP,97,6796.05,12.732,0.103,4.113,0.134,Volume leaders
+243,SP,556,113039.89,15.272,0.122,4.045,0.17,Volume leaders
+244,SC,110,14433.59,13.936,0.064,4.248,0.101,Volume leaders
+245,MG,60,8052.14,16.7,0.033,4.2,0.167,Volume leaders
+246,SP,26,3047.2,9.808,0.077,4.0,0.115,Reliable performers
+248,SP,25,1695.29,14.24,0.12,4.56,0.04,Reliable performers
+256,SC,31,5103.9,17.613,0.032,4.161,0.129,Problem sellers (act now)
+264,SP,11,859.52,10.455,0.091,4.091,0.091,Reliable performers
+267,MG,50,4034.3,15.94,0.14,3.939,0.184,Problem sellers (act now)
+269,SP,214,16157.65,15.533,0.136,4.131,0.141,Volume leaders
+270,SP,75,5612.86,15.693,0.12,3.833,0.167,Problem sellers (act now)
+272,SP,11,6719.85,11.455,0.091,4.0,0.182,Reliable performers
+277,SP,125,13567.09,12.528,0.096,4.033,0.154,Volume leaders
+280,RJ,72,6394.39,8.458,0.056,4.694,0.014,Reliable performers
+282,SP,391,25879.37,7.634,0.051,4.376,0.093,Volume leaders
+284,SP,316,37505.73,14.259,0.082,4.048,0.14,Volume leaders
+286,SC,247,26201.23,12.004,0.049,4.416,0.078,Volume leaders
+287,PR,78,22561.6,10.564,0.013,4.577,0.038,Reliable performers
+288,SP,168,8720.96,8.155,0.06,4.234,0.12,Volume leaders
+289,RJ,47,4223.45,10.064,0.17,4.106,0.149,Volume leaders
+290,PR,26,3599.25,10.462,0.038,4.08,0.16,Reliable performers
+292,SC,40,5363.01,15.475,0.05,4.325,0.15,Volume leaders
+295,PR,132,15238.88,14.856,0.061,4.068,0.136,Volume leaders
+299,SP,42,1143.05,7.381,0.071,4.643,0.024,Reliable performers
+303,SP,82,15027.08,15.098,0.171,3.622,0.256,Problem sellers (act now)
+307,PR,13,1688.88,9.846,0.0,4.692,0.0,Reliable performers
+308,SP,160,8294.9,12.362,0.088,4.21,0.115,Volume leaders
+309,SP,16,1604.59,9.562,0.062,4.625,0.0,Reliable performers
+311,SP,54,5042.55,14.5,0.093,4.148,0.111,Volume leaders
+313,PR,15,7045.99,9.0,0.0,4.667,0.0,Reliable performers
+317,SP,22,1215.79,7.773,0.045,4.182,0.136,Reliable performers
+319,PR,15,3578.0,10.533,0.0,4.667,0.0,Reliable performers
+329,SP,58,8711.4,12.862,0.069,4.241,0.086,Volume leaders
+330,SP,67,8870.97,10.209,0.06,3.791,0.239,Volume leaders
+332,SP,16,3654.0,14.375,0.062,4.0,0.2,Problem sellers (act now)
+333,SP,918,17053.68,12.244,0.105,4.12,0.136,Volume leaders
+335,PR,63,16701.79,10.556,0.032,4.222,0.143,Volume leaders
+336,SP,17,2415.93,8.0,0.059,4.529,0.059,Reliable performers
+337,SP,12,3709.0,12.25,0.167,4.0,0.091,Problem sellers (act now)
+339,SP,156,19669.63,14.333,0.083,4.143,0.13,Volume leaders
+340,SP,56,3008.2,9.571,0.054,4.255,0.091,Reliable performers
+342,SP,59,7303.58,9.475,0.085,4.475,0.051,Reliable performers
+343,RS,18,11465.04,7.222,0.056,4.556,0.111,Reliable performers
+345,SC,23,3794.52,7.522,0.0,4.364,0.136,Reliable performers
+352,PR,27,1244.0,5.148,0.0,4.704,0.037,Reliable performers
+356,RJ,21,5239.7,8.095,0.0,4.762,0.0,Reliable performers
+367,SP,17,2134.13,10.765,0.059,4.353,0.118,Reliable performers
+371,SP,81,14036.3,8.951,0.111,4.444,0.099,Volume leaders
+375,SP,198,10990.2,9.586,0.025,4.33,0.066,Volume leaders
+378,SP,18,4251.0,10.833,0.056,4.444,0.0,Reliable performers
+381,MG,147,11178.47,10.116,0.02,4.469,0.027,Volume leaders
+382,SP,54,4965.0,13.0,0.13,4.037,0.148,Volume leaders
+383,RJ,152,4508.1,8.73,0.059,4.283,0.072,Volume leaders
+389,SP,20,495.3,8.25,0.05,4.4,0.1,Reliable performers
+390,SP,24,2556.89,6.875,0.042,4.125,0.125,Reliable performers
+391,SP,1255,131673.11,10.328,0.078,4.209,0.1,Volume leaders
+394,SP,49,6415.07,10.612,0.02,4.021,0.191,Volume leaders
+395,SP,10,337.9,5.9,0.0,4.9,0.0,Reliable performers
+396,SP,15,806.8,5.133,0.0,4.267,0.133,Reliable performers
+397,SP,29,12209.3,9.862,0.103,4.607,0.036,Reliable performers
+413,SP,38,2299.28,14.711,0.026,4.789,0.026,Reliable performers
+418,RJ,20,4537.6,11.45,0.05,4.3,0.05,Reliable performers
+419,SP,31,2308.2,12.129,0.129,3.742,0.29,Problem sellers (act now)
+422,SP,36,4642.2,12.944,0.111,4.194,0.139,Volume leaders
+423,PR,58,9369.66,11.328,0.052,4.105,0.123,Volume leaders
+424,SP,198,51501.08,12.551,0.061,4.2,0.113,Volume leaders
+426,GO,10,921.5,9.2,0.0,4.3,0.1,Reliable performers
+427,PR,203,33058.04,13.892,0.113,4.118,0.138,Volume leaders
+429,RJ,13,2654.8,8.615,0.154,4.385,0.154,Reliable performers
+436,SC,50,6328.49,13.94,0.0,4.184,0.122,Volume leaders
+437,SP,11,1880.9,6.364,0.091,4.182,0.091,Reliable performers
+439,SP,21,6622.44,8.381,0.048,4.381,0.095,Reliable performers
+441,MG,65,9012.5,12.215,0.015,4.323,0.046,Volume leaders
+443,SP,16,13621.16,12.125,0.125,3.625,0.312,Problem sellers (act now)
+444,SP,60,5440.24,7.883,0.067,4.517,0.083,Reliable performers
+445,SC,80,8205.62,17.638,0.112,3.026,0.423,Problem sellers (act now)
+453,SP,133,12479.69,12.075,0.128,4.167,0.129,Volume leaders
+454,MG,16,981.86,23.0,0.188,3.562,0.25,Problem sellers (act now)
+455,RS,12,7892.99,16.833,0.083,4.083,0.167,Problem sellers (act now)
+460,SP,11,343.9,14.727,0.182,4.0,0.182,Problem sellers (act now)
+463,SP,24,7217.87,13.667,0.083,4.0,0.167,Problem sellers (act now)
+468,PR,27,1406.14,9.37,0.111,4.556,0.0,Reliable performers
+471,SP,135,8434.89,8.311,0.022,4.373,0.097,Volume leaders
+472,SP,117,9075.71,14.897,0.162,3.905,0.172,Problem sellers (act now)
+473,PR,186,19508.54,14.22,0.065,3.925,0.188,Volume leaders
+475,SP,1375,105125.89,15.398,0.108,4.172,0.132,Volume leaders
+476,MG,22,12342.6,12.909,0.045,3.818,0.182,Reliable performers
+481,SP,33,2666.7,22.576,0.182,4.0,0.182,Problem sellers (act now)
+482,SP,216,68187.89,12.991,0.157,4.25,0.097,Volume leaders
+486,SP,48,1158.8,16.062,0.188,4.0,0.125,Problem sellers (act now)
+488,MG,17,3148.0,8.765,0.0,4.353,0.118,Reliable performers
+492,SP,13,1433.6,12.0,0.0,3.727,0.273,Reliable performers
+493,CE,11,859.3,21.364,0.091,4.0,0.182,Problem sellers (act now)
+497,GO,15,1833.43,9.867,0.0,4.6,0.0,Reliable performers
+498,SP,21,1865.09,20.476,0.286,3.524,0.333,Problem sellers (act now)
+502,RJ,87,5793.24,11.368,0.115,3.885,0.195,Volume leaders
+503,SP,118,15161.1,11.831,0.093,3.991,0.162,Volume leaders
+505,SP,10,2045.85,12.6,0.0,3.9,0.2,Reliable performers
+506,PR,14,451.1,8.857,0.071,4.071,0.214,Reliable performers
+508,SP,179,21505.38,12.24,0.078,4.011,0.162,Volume leaders
+509,RJ,22,11857.08,9.318,0.136,4.5,0.091,Reliable performers
+510,SP,31,3297.9,6.419,0.032,4.258,0.065,Reliable performers
+514,RJ,133,11813.2,13.992,0.075,4.12,0.12,Volume leaders
+515,SP,16,1990.79,12.812,0.125,4.188,0.125,Problem sellers (act now)
+516,SC,19,3831.9,8.263,0.0,4.474,0.053,Reliable performers
+524,MG,239,28700.61,13.686,0.071,4.329,0.101,Volume leaders
+528,SP,11,5518.0,16.909,0.182,4.091,0.182,Problem sellers (act now)
+529,SP,43,2352.15,18.256,0.349,3.571,0.286,Problem sellers (act now)
+532,RJ,127,16077.8,12.417,0.087,4.425,0.071,Volume leaders
+539,SP,15,657.5,6.933,0.067,3.4,0.333,Reliable performers
+541,MG,13,766.92,13.538,0.154,4.538,0.0,Reliable performers
+548,RS,304,31169.06,10.467,0.056,4.403,0.063,Volume leaders
+550,MG,105,13394.94,6.343,0.019,4.61,0.048,Reliable performers
+551,MG,33,6413.72,13.424,0.121,4.303,0.091,Reliable performers
+554,PR,13,785.6,8.769,0.0,4.923,0.0,Reliable performers
+558,SP,576,191717.21,12.84,0.102,4.371,0.096,Volume leaders
+559,PR,20,1991.9,9.1,0.0,4.444,0.0,Reliable performers
+560,SP,53,2359.84,6.943,0.0,4.415,0.038,Reliable performers
+563,SP,16,535.4,7.812,0.0,4.688,0.062,Reliable performers
+565,SP,17,12133.83,11.0,0.059,4.125,0.125,Reliable performers
+572,MG,40,13422.24,12.675,0.0,4.333,0.051,Reliable performers
+574,SP,63,18969.0,12.889,0.063,4.065,0.145,Volume leaders
+575,SP,11,1400.4,9.0,0.0,4.3,0.0,Reliable performers
+579,SP,12,363.8,16.333,0.083,4.0,0.167,Problem sellers (act now)
+580,SP,14,1484.48,10.643,0.071,4.357,0.143,Reliable performers
+581,SP,24,4296.51,16.667,0.375,3.458,0.292,Problem sellers (act now)
+582,SP,62,12443.28,14.387,0.113,3.984,0.177,Volume leaders
+583,SC,10,2355.0,20.9,0.0,4.4,0.1,Reliable performers
+584,RS,165,6913.53,8.091,0.024,4.39,0.067,Volume leaders
+586,SP,11,343.4,8.091,0.0,4.4,0.0,Reliable performers
+588,SP,61,3855.2,14.164,0.164,3.983,0.2,Problem sellers (act now)
+589,SP,15,749.35,6.133,0.067,3.5,0.214,Reliable performers
+590,SP,19,1935.9,11.105,0.0,4.111,0.056,Reliable performers
+591,SP,39,5774.6,13.641,0.205,3.789,0.211,Problem sellers (act now)
+594,RS,18,6911.71,11.667,0.056,3.778,0.222,Reliable performers
+597,MG,10,1572.88,11.5,0.0,3.9,0.2,Reliable performers
+598,RJ,17,1500.34,13.294,0.059,4.375,0.0,Reliable performers
+602,PR,276,43336.87,9.341,0.025,4.495,0.069,Volume leaders
+604,SC,36,2435.3,14.944,0.111,3.833,0.194,Problem sellers (act now)
+605,PR,10,1139.8,6.1,0.0,4.8,0.0,Reliable performers
+607,SP,381,12097.32,10.866,0.055,3.955,0.166,Volume leaders
+614,SP,80,5690.95,9.75,0.125,3.762,0.238,Volume leaders
+616,RJ,16,1082.45,7.688,0.0,4.562,0.062,Reliable performers
+617,MG,42,4705.29,14.762,0.071,4.125,0.15,Volume leaders
+618,SP,30,5638.62,9.667,0.1,4.3,0.033,Reliable performers
+619,SP,26,3072.3,11.385,0.077,4.0,0.115,Reliable performers
+620,SP,20,8286.1,30.35,0.3,3.4,0.3,Problem sellers (act now)
+628,SP,83,12235.22,9.855,0.072,4.098,0.146,Volume leaders
+632,SP,493,37781.37,14.032,0.108,4.092,0.136,Volume leaders
+633,RS,15,730.67,8.0,0.0,4.733,0.0,Reliable performers
+636,PR,17,1574.75,9.118,0.0,4.588,0.059,Reliable performers
+641,PR,69,30716.3,13.623,0.101,4.261,0.101,Volume leaders
+642,SP,19,987.0,10.053,0.053,4.368,0.105,Reliable performers
+644,SP,636,42034.49,9.426,0.074,4.273,0.103,Volume leaders
+645,SP,45,3322.08,5.133,0.044,4.356,0.067,Reliable performers
+647,PR,25,7488.85,11.56,0.0,4.208,0.083,Reliable performers
+648,MG,32,24665.0,13.438,0.125,4.375,0.062,Reliable performers
+650,SP,21,993.97,7.095,0.048,4.524,0.095,Reliable performers
+651,SP,130,3199.35,10.454,0.038,4.24,0.093,Volume leaders
+652,RJ,18,1442.8,7.222,0.0,4.0,0.222,Reliable performers
+656,SP,11,973.4,13.545,0.091,4.091,0.182,Reliable performers
+659,MG,39,4023.8,13.282,0.077,4.462,0.051,Reliable performers
+660,SP,23,1209.64,10.435,0.043,4.174,0.087,Reliable performers
+661,SP,93,7633.7,7.301,0.054,4.239,0.12,Volume leaders
+665,SP,114,19225.0,11.947,0.053,4.319,0.106,Volume leaders
+667,SP,20,590.62,7.35,0.1,4.7,0.0,Reliable performers
+669,SP,19,991.6,11.474,0.158,4.105,0.105,Problem sellers (act now)
+673,SP,26,1861.45,9.077,0.0,4.769,0.0,Reliable performers
+674,SP,11,2656.9,10.455,0.0,3.909,0.182,Reliable performers
+694,SP,10,1760.0,6.8,0.1,4.9,0.0,Reliable performers
+696,SP,102,4106.66,7.451,0.078,4.515,0.059,Volume leaders
+698,SP,18,404.47,8.611,0.167,4.389,0.056,Reliable performers
+701,PR,10,1477.0,16.3,0.1,4.1,0.1,Problem sellers (act now)
+704,PI,11,2562.9,13.273,0.0,4.364,0.091,Reliable performers
+711,SP,142,32507.92,14.303,0.113,4.248,0.092,Volume leaders
+715,SP,36,1524.7,13.222,0.028,4.417,0.056,Reliable performers
+716,SP,199,12751.57,8.497,0.06,4.432,0.075,Volume leaders
+719,PR,11,3415.7,12.182,0.091,4.364,0.0,Reliable performers
+722,SP,10,822.0,8.2,0.0,4.9,0.0,Reliable performers
+723,PR,10,356.3,12.6,0.1,4.8,0.0,Reliable performers
+724,SP,25,2633.4,11.4,0.08,4.52,0.08,Reliable performers
+725,SP,209,10962.11,8.785,0.105,4.23,0.091,Volume leaders
+726,SP,213,7478.56,15.324,0.188,4.009,0.17,Volume leaders
+728,SP,46,1083.76,6.087,0.043,4.239,0.13,Reliable performers
+729,SP,59,9272.9,26.729,0.136,3.345,0.276,Problem sellers (act now)
+732,SP,84,4960.63,8.06,0.036,4.107,0.155,Volume leaders
+737,MG,16,1018.75,11.938,0.062,3.5,0.312,Problem sellers (act now)
+738,SC,73,4668.2,9.507,0.041,4.11,0.151,Volume leaders
+744,SP,10,2240.0,4.6,0.0,4.8,0.0,Reliable performers
+748,SP,107,8444.55,11.813,0.019,4.528,0.038,Volume leaders
+752,PR,34,2635.84,10.618,0.0,4.353,0.088,Reliable performers
+755,SP,67,9227.29,13.209,0.045,4.104,0.149,Volume leaders
+756,SP,29,2374.3,16.655,0.172,4.429,0.071,Problem sellers (act now)
+758,SP,14,1064.56,8.5,0.071,4.5,0.0,Reliable performers
+764,SP,14,491.94,12.571,0.0,4.429,0.071,Reliable performers
+765,RJ,33,917.6,13.364,0.091,4.606,0.061,Reliable performers
+766,SP,38,44212.5,9.632,0.053,4.421,0.053,Reliable performers
+769,SP,39,2988.7,8.487,0.051,4.41,0.077,Reliable performers
+770,SP,18,36459.0,12.0,0.0,4.278,0.111,Reliable performers
+771,RJ,10,1304.9,24.6,0.2,4.4,0.0,Problem sellers (act now)
+775,SP,22,3548.52,11.136,0.136,3.955,0.227,Problem sellers (act now)
+776,SC,36,8969.0,10.806,0.083,4.194,0.056,Reliable performers
+777,SP,22,9548.8,9.864,0.182,4.364,0.091,Reliable performers
+778,SP,81,7719.5,8.444,0.037,4.531,0.074,Reliable performers
+780,SP,49,5418.0,13.918,0.204,3.878,0.204,Problem sellers (act now)
+781,SP,45,5183.92,9.289,0.022,4.333,0.067,Reliable performers
+782,PR,20,1464.0,11.9,0.0,4.7,0.0,Reliable performers
+783,MG,28,4493.96,12.786,0.036,3.893,0.214,Reliable performers
+784,MG,95,10841.4,12.747,0.074,4.223,0.085,Volume leaders
+791,SP,20,2769.8,10.85,0.0,4.45,0.05,Reliable performers
+794,SC,160,22472.4,14.331,0.056,4.275,0.094,Volume leaders
+795,SC,17,4465.99,24.941,0.059,4.0,0.125,Problem sellers (act now)
+798,SP,1801,120332.81,9.152,0.064,3.991,0.157,Volume leaders
+803,SP,11,1005.0,5.182,0.0,4.6,0.0,Reliable performers
+806,SP,35,1287.81,8.2,0.0,4.629,0.029,Reliable performers
+810,PR,162,28841.75,14.074,0.037,4.037,0.168,Volume leaders
+817,MG,21,7029.0,9.095,0.0,4.571,0.048,Reliable performers
+820,SP,102,7159.48,8.225,0.049,4.48,0.059,Volume leaders
+821,SP,75,3452.19,11.013,0.147,3.892,0.189,Volume leaders
+825,SP,19,8167.9,5.368,0.158,4.105,0.105,Reliable performers
+829,SP,27,1756.0,11.778,0.185,4.038,0.192,Problem sellers (act now)
+830,SP,14,4955.42,14.286,0.143,3.857,0.214,Problem sellers (act now)
+832,SP,66,7415.3,11.152,0.091,4.0,0.141,Volume leaders
+835,SP,25,369.4,10.0,0.0,4.28,0.08,Reliable performers
+836,SP,18,2045.0,4.278,0.0,4.556,0.111,Reliable performers
+838,SP,12,1564.37,9.083,0.0,4.583,0.083,Reliable performers
+840,SC,16,12446.85,15.125,0.125,4.5,0.062,Reliable performers
+849,SP,12,651.99,8.333,0.083,4.583,0.083,Reliable performers
+850,SP,12,16788.0,10.75,0.083,4.25,0.083,Reliable performers
+851,PR,35,3922.0,8.171,0.029,4.486,0.086,Reliable performers
+852,SP,38,1214.99,8.947,0.053,4.263,0.105,Reliable performers
+857,SP,15,1263.05,5.333,0.133,4.467,0.133,Reliable performers
+859,SP,66,9656.62,10.955,0.106,4.015,0.2,Volume leaders
+862,RS,43,8217.48,10.186,0.023,4.628,0.023,Reliable performers
+863,SP,110,7327.48,9.864,0.073,4.364,0.064,Volume leaders
+864,SP,60,3151.8,8.917,0.033,4.45,0.083,Reliable performers
+865,MG,103,10267.2,14.67,0.058,3.859,0.182,Volume leaders
+870,SP,10,1535.2,4.7,0.0,4.4,0.0,Reliable performers
+875,BA,26,7177.88,16.577,0.154,3.962,0.192,Problem sellers (act now)
+878,SP,61,4042.3,11.557,0.082,4.459,0.066,Volume leaders
+879,SP,17,633.99,7.235,0.0,4.176,0.118,Reliable performers
+880,RJ,10,2760.2,11.3,0.1,4.5,0.1,Reliable performers
+883,SP,62,3159.02,8.806,0.081,3.855,0.177,Volume leaders
+885,RJ,18,1996.8,11.611,0.056,4.111,0.167,Reliable performers
+886,MG,47,3088.58,11.277,0.043,3.787,0.255,Volume leaders
+887,PR,78,6295.87,10.782,0.038,4.256,0.103,Volume leaders
+888,SP,17,1471.94,8.412,0.0,4.647,0.059,Reliable performers
+890,SP,41,7741.02,19.024,0.146,3.927,0.244,Problem sellers (act now)
+896,SP,10,528.26,9.6,0.0,4.3,0.0,Reliable performers
+897,MG,46,15623.28,8.587,0.022,4.543,0.043,Reliable performers
+900,RS,44,26575.0,11.864,0.045,4.14,0.116,Reliable performers
+901,RJ,39,25346.1,10.103,0.077,4.297,0.135,Reliable performers
+902,BA,348,217940.44,12.983,0.043,4.194,0.104,Volume leaders
+903,MG,39,1891.76,7.385,0.0,4.564,0.026,Reliable performers
+909,MS,17,3357.84,8.941,0.0,4.941,0.0,Reliable performers
+910,SP,22,10103.52,17.273,0.136,4.455,0.091,Problem sellers (act now)
+918,SP,16,1504.0,13.75,0.125,3.938,0.188,Problem sellers (act now)
+919,SP,12,3761.94,8.167,0.083,4.167,0.083,Reliable performers
+921,SP,90,6192.18,12.244,0.056,4.4,0.067,Volume leaders
+923,SP,71,3677.05,14.028,0.113,4.113,0.085,Volume leaders
+924,SP,67,46428.25,9.522,0.03,4.134,0.119,Volume leaders
+928,DF,86,9815.1,9.942,0.0,4.209,0.116,Volume leaders
+931,SP,14,1839.86,17.643,0.143,4.214,0.143,Problem sellers (act now)
+941,SP,25,3636.0,7.36,0.08,4.625,0.042,Reliable performers
+946,SP,12,567.79,5.167,0.083,4.25,0.083,Reliable performers
+948,SP,18,2410.0,9.056,0.056,3.944,0.167,Reliable performers
+950,RJ,15,892.1,10.467,0.0,4.133,0.133,Reliable performers
+951,SP,28,855.4,5.429,0.0,4.429,0.071,Reliable performers
+955,SP,15,831.21,15.867,0.2,3.467,0.267,Problem sellers (act now)
+960,SP,122,18119.7,15.762,0.18,4.017,0.165,Problem sellers (act now)
+961,SP,11,2073.3,13.909,0.182,3.273,0.364,Problem sellers (act now)
+964,ES,15,862.9,9.8,0.0,4.667,0.0,Reliable performers
+971,MG,17,3454.09,13.471,0.235,2.412,0.588,Problem sellers (act now)
+972,SP,14,21519.5,22.929,0.643,1.929,0.714,Problem sellers (act now)
+975,SP,11,2206.43,9.545,0.091,4.091,0.182,Reliable performers
+976,SP,134,20545.89,9.179,0.09,4.323,0.105,Volume leaders
+980,SP,74,11879.29,12.459,0.068,4.0,0.123,Volume leaders
+982,SP,10,1517.77,12.5,0.1,3.7,0.2,Problem sellers (act now)
+986,MG,123,27117.7,12.325,0.13,4.0,0.197,Volume leaders
+988,SP,1122,36483.55,12.876,0.105,4.04,0.142,Volume leaders
+989,SP,17,2149.2,8.294,0.0,4.647,0.059,Reliable performers
+996,SP,63,7748.5,10.46,0.063,4.603,0.048,Reliable performers
+997,MG,17,1536.19,8.235,0.0,4.588,0.0,Reliable performers
+999,SP,291,65745.61,10.247,0.089,4.408,0.091,Volume leaders
+1000,SP,15,1344.39,13.4,0.0,4.267,0.067,Reliable performers
+1005,SP,11,1045.47,12.091,0.091,4.182,0.091,Reliable performers
+1007,SP,43,7577.59,7.442,0.047,4.302,0.14,Reliable performers
+1010,RJ,31,4217.55,8.194,0.097,4.484,0.065,Reliable performers
+1012,SP,61,7639.26,12.951,0.066,4.23,0.18,Volume leaders
+1013,SP,13,298.83,9.0,0.077,3.769,0.231,Reliable performers
+1018,SP,33,3556.13,8.303,0.0,4.303,0.091,Reliable performers
+1020,SP,107,7294.21,10.832,0.065,3.651,0.255,Volume leaders
+1022,SC,11,1094.8,22.909,0.182,4.182,0.0,Problem sellers (act now)
+1025,RS,133,26376.0,14.632,0.015,4.553,0.038,Volume leaders
+1026,RJ,19,989.47,6.579,0.105,4.0,0.211,Reliable performers
+1031,SP,21,881.35,9.952,0.048,4.15,0.1,Reliable performers
+1034,SP,28,884.2,9.464,0.036,3.893,0.179,Reliable performers
+1035,SP,20,1483.0,11.95,0.2,3.85,0.2,Problem sellers (act now)
+1042,RS,106,22972.52,10.604,0.019,4.434,0.075,Volume leaders
+1043,MG,154,15062.1,8.156,0.032,4.373,0.078,Volume leaders
+1044,SP,16,2101.5,13.812,0.0,3.938,0.125,Reliable performers
+1049,SP,215,15741.6,9.023,0.079,4.367,0.07,Volume leaders
+1052,PR,12,604.9,8.917,0.0,4.5,0.0,Reliable performers
+1053,RS,14,794.3,6.643,0.071,4.214,0.071,Reliable performers
+1055,SC,64,2880.98,13.562,0.062,4.266,0.078,Volume leaders
+1056,SP,45,8018.0,8.244,0.067,4.156,0.133,Reliable performers
+1059,SP,47,3028.93,12.255,0.0,3.652,0.196,Volume leaders
+1061,SP,11,1614.88,21.0,0.182,3.4,0.3,Problem sellers (act now)
+1062,SC,14,2126.07,12.0,0.071,4.429,0.071,Reliable performers
+1063,SP,27,3597.63,12.667,0.074,4.185,0.148,Reliable performers
+1064,MT,54,7784.5,13.648,0.019,4.426,0.056,Volume leaders
+1066,SP,89,4993.91,11.551,0.135,4.247,0.112,Volume leaders
+1070,RS,38,2962.0,9.711,0.0,4.526,0.026,Reliable performers
+1071,SP,10,585.3,16.2,0.2,4.2,0.1,Problem sellers (act now)
+1072,RS,10,768.9,12.1,0.0,4.8,0.0,Reliable performers
+1074,SP,16,1309.0,9.688,0.188,4.438,0.062,Reliable performers
+1075,SP,13,1219.89,13.308,0.0,4.923,0.0,Reliable performers
+1076,SC,128,9197.59,12.086,0.047,4.406,0.094,Volume leaders
+1079,SP,13,1134.6,5.846,0.154,4.462,0.077,Reliable performers
+1081,RS,14,9925.5,14.429,0.071,4.154,0.0,Reliable performers
+1082,MG,12,1328.02,9.417,0.083,4.333,0.083,Reliable performers
+1086,PR,18,5984.31,16.111,0.056,4.0,0.167,Problem sellers (act now)
+1093,PR,53,17564.8,17.491,0.151,4.094,0.151,Problem sellers (act now)
+1094,PR,22,4172.23,12.273,0.136,4.095,0.19,Problem sellers (act now)
+1099,SP,183,16696.38,11.918,0.066,4.197,0.126,Volume leaders
+1101,SC,80,6238.73,9.875,0.025,3.936,0.167,Volume leaders
+1110,ES,195,24569.93,12.938,0.067,4.062,0.141,Volume leaders
+1112,SP,186,38949.72,17.624,0.14,2.781,0.475,Problem sellers (act now)
+1113,SP,27,15614.4,5.63,0.037,4.778,0.0,Reliable performers
+1116,SP,58,14161.86,9.81,0.034,4.448,0.069,Reliable performers
+1122,SP,42,2586.51,12.024,0.048,3.81,0.238,Volume leaders
+1124,SP,10,3089.99,8.3,0.0,4.9,0.0,Reliable performers
+1127,RJ,57,51057.54,9.105,0.0,4.579,0.053,Reliable performers
+1130,SP,31,5989.68,14.613,0.0,4.419,0.065,Reliable performers
+1132,SP,18,1312.1,8.611,0.056,4.667,0.0,Reliable performers
+1133,MG,388,32641.25,11.036,0.026,4.328,0.075,Volume leaders
+1134,SP,11,2640.9,10.727,0.091,3.818,0.182,Reliable performers
+1137,SP,50,9065.08,18.04,0.14,4.245,0.143,Problem sellers (act now)
+1140,SP,60,3873.33,8.8,0.083,4.207,0.121,Volume leaders
+1145,SP,524,39926.39,10.857,0.063,4.137,0.138,Volume leaders
+1147,RJ,21,674.8,8.0,0.095,4.429,0.143,Reliable performers
+1148,SP,76,5661.51,10.447,0.092,3.96,0.16,Volume leaders
+1150,SP,46,1600.88,8.891,0.065,4.543,0.065,Reliable performers
+1151,SP,11,619.12,7.364,0.091,4.1,0.1,Reliable performers
+1155,PR,58,10454.2,11.793,0.034,4.569,0.052,Reliable performers
+1158,SP,83,6033.7,9.855,0.157,4.458,0.084,Volume leaders
+1162,SP,26,3578.2,13.385,0.038,4.423,0.077,Reliable performers
+1167,SP,13,740.59,9.538,0.077,4.462,0.077,Reliable performers
+1170,SP,54,6911.02,7.537,0.111,4.796,0.037,Reliable performers
+1172,SP,83,4837.9,8.904,0.06,4.542,0.012,Volume leaders
+1173,SP,28,3478.93,10.679,0.071,3.929,0.214,Reliable performers
+1176,SP,13,560.7,9.308,0.0,4.308,0.077,Reliable performers
+1179,SP,36,6622.0,12.694,0.056,3.861,0.167,Volume leaders
+1182,MS,15,2476.3,17.267,0.2,4.286,0.143,Problem sellers (act now)
+1183,SP,972,187588.73,21.891,0.101,3.499,0.255,Volume leaders
+1186,SP,36,3642.18,9.833,0.028,3.639,0.25,Volume leaders
+1190,SC,11,2190.8,25.727,0.273,3.545,0.273,Problem sellers (act now)
+1192,MG,28,2506.21,14.179,0.036,3.964,0.071,Reliable performers
+1194,PR,128,14842.53,10.25,0.062,4.378,0.055,Volume leaders
+1197,SP,41,4249.59,11.0,0.073,4.561,0.024,Reliable performers
+1199,PR,12,7729.0,7.667,0.0,4.75,0.0,Reliable performers
+1204,RJ,13,7482.0,13.538,0.0,3.385,0.385,Problem sellers (act now)
+1205,MG,15,4969.71,11.533,0.0,3.867,0.2,Reliable performers
+1208,SP,38,11418.51,15.789,0.211,3.447,0.289,Problem sellers (act now)
+1210,SC,82,43510.84,11.646,0.037,4.439,0.061,Volume leaders
+1216,SP,29,4995.56,13.207,0.034,4.138,0.103,Reliable performers
+1219,SP,104,11496.11,9.644,0.058,4.442,0.077,Volume leaders
+1220,MG,17,1715.7,15.588,0.118,4.353,0.118,Problem sellers (act now)
+1225,PR,90,11392.42,15.133,0.1,4.068,0.148,Volume leaders
+1226,MG,112,4437.8,8.964,0.0,4.375,0.098,Volume leaders
+1230,PR,18,4718.01,10.167,0.111,4.667,0.056,Reliable performers
+1231,MG,21,7625.35,13.476,0.048,4.286,0.048,Reliable performers
+1233,MG,42,6387.59,17.024,0.119,3.976,0.171,Problem sellers (act now)
+1239,SP,34,9619.09,14.735,0.147,3.941,0.206,Problem sellers (act now)
+1241,SP,36,5944.63,26.222,0.333,3.278,0.361,Problem sellers (act now)
+1242,SC,16,995.04,17.625,0.25,4.312,0.062,Problem sellers (act now)
+1243,SP,38,6143.04,9.289,0.026,4.324,0.081,Reliable performers
+1244,SP,14,1004.29,7.143,0.071,4.643,0.0,Reliable performers
+1247,SP,21,2909.5,14.762,0.143,4.0,0.143,Problem sellers (act now)
+1248,SP,13,2283.3,6.692,0.0,4.923,0.0,Reliable performers
+1249,PR,525,11865.45,13.912,0.063,4.218,0.104,Volume leaders
+1251,MG,56,7454.56,12.732,0.071,4.145,0.109,Volume leaders
+1252,MG,12,3385.03,5.0,0.0,4.75,0.083,Reliable performers
+1254,SP,155,26249.33,15.116,0.129,4.19,0.105,Volume leaders
+1255,GO,57,6406.23,11.807,0.035,4.667,0.018,Reliable performers
+1258,SP,19,1607.4,18.895,0.263,3.526,0.263,Problem sellers (act now)
+1264,MG,153,53377.92,14.131,0.072,3.901,0.178,Volume leaders
+1266,SP,499,20785.04,14.323,0.06,3.828,0.186,Volume leaders
+1268,SP,58,3635.37,11.862,0.138,4.431,0.086,Volume leaders
+1273,SP,29,6761.16,6.931,0.0,4.103,0.172,Reliable performers
+1274,RJ,76,12235.53,10.75,0.092,4.224,0.184,Volume leaders
+1278,MG,62,5759.66,14.645,0.065,4.183,0.117,Volume leaders
+1282,SP,33,42829.0,6.273,0.03,4.091,0.182,Reliable performers
+1285,RJ,11,1236.0,9.727,0.091,3.818,0.182,Reliable performers
+1286,PR,32,334.7,10.75,0.0,5.0,0.0,Reliable performers
+1287,SP,14,3554.32,13.5,0.143,3.643,0.214,Problem sellers (act now)
+1293,SP,160,18820.62,11.394,0.119,4.05,0.132,Volume leaders
+1295,SP,17,2943.0,9.765,0.0,4.765,0.0,Reliable performers
+1296,MG,12,612.8,14.833,0.083,4.5,0.083,Reliable performers
+1302,RJ,10,647.0,10.0,0.2,3.0,0.4,Problem sellers (act now)
+1303,SP,221,33961.9,15.244,0.122,4.1,0.155,Volume leaders
+1304,SC,130,7193.99,9.892,0.008,4.323,0.062,Volume leaders
+1306,SP,13,2123.19,8.846,0.0,4.615,0.0,Reliable performers
+1308,CE,16,6384.0,12.188,0.062,4.375,0.125,Reliable performers
+1311,SP,60,7602.8,9.7,0.067,4.367,0.1,Reliable performers
+1312,SP,19,1916.67,7.895,0.105,4.632,0.105,Reliable performers
+1314,SP,18,1776.0,7.944,0.0,3.722,0.278,Reliable performers
+1315,SP,73,7650.5,9.671,0.068,4.384,0.068,Volume leaders
+1324,SP,37,9048.05,12.622,0.108,4.162,0.135,Volume leaders
+1327,PR,22,2220.0,15.636,0.091,3.864,0.182,Problem sellers (act now)
+1329,MG,114,9667.78,7.825,0.026,4.088,0.132,Volume leaders
+1331,PR,41,4642.67,11.707,0.024,4.225,0.075,Reliable performers
+1332,MG,44,4793.1,6.636,0.0,4.477,0.068,Reliable performers
+1334,SP,10,684.71,11.8,0.1,4.7,0.0,Reliable performers
+1335,SP,189,10219.76,8.656,0.095,4.181,0.138,Volume leaders
+1351,RJ,13,2141.49,9.538,0.077,3.923,0.231,Reliable performers
+1352,DF,44,2679.87,14.068,0.091,4.25,0.114,Volume leaders
+1356,SP,22,2096.6,9.273,0.0,4.318,0.091,Reliable performers
+1359,SC,18,2426.3,7.833,0.0,4.278,0.111,Reliable performers
+1362,PR,22,1207.77,7.636,0.0,4.5,0.0,Reliable performers
+1365,RS,36,2276.1,12.806,0.0,4.618,0.059,Reliable performers
+1366,PR,16,9139.2,13.0,0.0,4.071,0.143,Reliable performers
+1367,SP,33,4136.71,6.182,0.061,4.455,0.091,Reliable performers
+1368,GO,15,2223.38,9.933,0.0,3.8,0.133,Reliable performers
+1371,SP,11,1463.0,10.0,0.091,4.364,0.091,Reliable performers
+1372,SC,11,1641.6,17.727,0.273,3.727,0.182,Problem sellers (act now)
+1375,RS,90,21908.56,10.5,0.022,3.977,0.136,Volume leaders
+1377,SC,30,1700.69,13.9,0.067,3.931,0.172,Problem sellers (act now)
+1378,RJ,11,1667.0,9.0,0.0,4.455,0.091,Reliable performers
+1380,MG,14,2877.7,14.857,0.071,4.357,0.071,Reliable performers
+1383,SP,45,6772.89,9.978,0.156,4.067,0.156,Volume leaders
+1389,SP,74,3827.63,9.784,0.095,4.096,0.151,Volume leaders
+1390,SP,42,7855.2,11.667,0.143,3.929,0.19,Problem sellers (act now)
+1391,PR,17,962.32,20.647,0.176,3.75,0.188,Problem sellers (act now)
+1392,SP,35,3956.5,11.343,0.029,4.6,0.029,Reliable performers
+1393,MG,20,2572.22,14.4,0.2,3.85,0.15,Problem sellers (act now)
+1395,PR,64,8915.39,12.969,0.031,4.125,0.109,Volume leaders
+1397,SP,163,13516.5,11.607,0.061,3.988,0.149,Volume leaders
+1398,SP,14,1134.59,14.214,0.071,3.571,0.286,Problem sellers (act now)
+1400,SP,42,3570.64,8.69,0.024,4.244,0.122,Reliable performers
+1402,SP,123,30423.92,11.455,0.098,4.139,0.139,Volume leaders
+1403,SP,92,19921.17,11.359,0.12,4.198,0.11,Volume leaders
+1412,MG,19,4201.66,18.0,0.316,3.263,0.368,Problem sellers (act now)
+1414,SP,1647,100928.0,11.112,0.061,4.152,0.129,Volume leaders
+1415,MG,85,9870.48,9.106,0.012,4.424,0.082,Volume leaders
+1416,SC,122,7498.8,14.066,0.049,4.273,0.074,Volume leaders
+1417,SC,20,4147.8,23.1,0.3,3.8,0.25,Problem sellers (act now)
+1418,PR,15,1567.9,16.267,0.133,3.533,0.2,Problem sellers (act now)
+1423,SP,46,3239.9,13.761,0.087,4.37,0.022,Volume leaders
+1424,SP,39,3769.73,13.462,0.154,4.333,0.077,Problem sellers (act now)
+1427,RJ,33,3848.4,13.182,0.091,4.152,0.152,Reliable performers
+1428,SP,20,2648.44,12.5,0.15,3.95,0.15,Problem sellers (act now)
+1431,SP,19,772.16,10.105,0.053,4.368,0.105,Reliable performers
+1433,SC,64,13706.43,15.297,0.109,4.234,0.125,Volume leaders
+1434,SP,12,1437.8,11.333,0.25,3.583,0.333,Problem sellers (act now)
+1435,SP,14,1182.2,4.286,0.0,4.643,0.071,Reliable performers
+1438,SP,144,22031.18,11.757,0.146,3.901,0.184,Volume leaders
+1439,PE,335,55006.4,12.328,0.045,4.32,0.087,Volume leaders
+1440,MG,12,909.58,10.333,0.167,4.417,0.083,Reliable performers
+1441,RS,10,722.1,5.9,0.1,4.3,0.1,Reliable performers
+1445,SP,34,5104.22,6.588,0.029,4.147,0.147,Reliable performers
+1447,RS,55,19047.3,12.0,0.055,4.145,0.164,Volume leaders
+1449,PR,12,2708.5,16.333,0.083,4.25,0.083,Problem sellers (act now)
+1451,SP,55,3366.4,9.982,0.018,4.218,0.091,Reliable performers
+1457,SC,18,3386.56,15.167,0.111,4.333,0.111,Problem sellers (act now)
+1460,RN,14,3266.6,12.929,0.0,4.786,0.0,Reliable performers
+1463,SP,12,4677.29,9.0,0.0,3.5,0.333,Reliable performers
+1466,PR,73,10633.59,25.658,0.301,3.145,0.406,Problem sellers (act now)
+1469,SP,63,13526.98,17.46,0.222,3.73,0.19,Problem sellers (act now)
+1472,SP,11,1202.62,12.818,0.182,4.455,0.091,Problem sellers (act now)
+1475,RS,56,21146.98,11.482,0.054,4.304,0.054,Volume leaders
+1476,RJ,10,777.5,9.6,0.1,4.5,0.0,Reliable performers
+1478,PR,22,5336.5,8.409,0.0,4.545,0.045,Reliable performers
+1479,SP,45,4541.16,10.422,0.022,4.523,0.068,Reliable performers
+1480,SP,17,2328.1,15.706,0.235,4.353,0.059,Problem sellers (act now)
+1481,MG,32,7720.35,19.875,0.094,4.167,0.1,Problem sellers (act now)
+1482,SP,22,797.48,9.818,0.045,4.591,0.045,Reliable performers
+1485,SP,10,5239.98,8.7,0.0,4.4,0.1,Reliable performers
+1490,SP,66,3839.98,9.712,0.106,4.303,0.106,Volume leaders
+1492,PR,17,848.3,13.588,0.118,4.235,0.118,Problem sellers (act now)
+1494,SP,109,6600.5,8.899,0.028,4.211,0.138,Volume leaders
+1496,SP,23,3907.5,8.783,0.0,4.727,0.0,Reliable performers
+1497,SP,124,6068.55,13.234,0.161,4.131,0.131,Volume leaders
+1498,SP,19,926.3,13.053,0.105,3.789,0.211,Problem sellers (act now)
+1502,SP,118,12898.42,12.297,0.144,3.88,0.179,Volume leaders
+1505,RJ,64,3431.57,12.281,0.016,4.095,0.175,Volume leaders
+1509,MG,14,2472.86,14.0,0.071,3.786,0.143,Problem sellers (act now)
+1514,SP,321,49110.48,13.611,0.09,4.22,0.113,Volume leaders
+1515,GO,42,7368.9,8.762,0.024,4.81,0.0,Reliable performers
+1516,MG,41,9484.9,15.537,0.049,4.512,0.073,Reliable performers
+1522,SP,58,7932.7,10.259,0.034,4.035,0.123,Volume leaders
+1523,SP,34,3788.15,15.118,0.088,4.03,0.121,Problem sellers (act now)
+1527,SP,29,4668.3,11.379,0.069,4.071,0.179,Reliable performers
+1528,SP,56,30929.81,10.161,0.143,4.273,0.109,Volume leaders
+1529,SP,26,1433.3,12.808,0.154,3.846,0.231,Problem sellers (act now)
+1530,SP,324,54265.67,12.306,0.086,4.034,0.15,Volume leaders
+1532,SP,23,1695.44,9.087,0.0,3.957,0.174,Reliable performers
+1534,DF,86,7412.26,13.233,0.081,4.209,0.105,Volume leaders
+1535,SP,21,1405.63,7.476,0.048,3.762,0.238,Reliable performers
+1536,SP,297,30703.22,15.869,0.141,3.874,0.201,Volume leaders
+1537,DF,18,3862.79,9.611,0.0,4.778,0.0,Reliable performers
+1539,RJ,17,1312.36,11.0,0.176,4.059,0.118,Problem sellers (act now)
+1540,PR,139,25000.84,15.813,0.036,3.942,0.158,Volume leaders
+1542,SP,61,5430.48,13.754,0.131,3.948,0.155,Problem sellers (act now)
+1543,SP,17,1751.82,15.765,0.118,4.471,0.118,Problem sellers (act now)
+1544,RJ,18,1218.8,11.389,0.056,4.111,0.167,Reliable performers
+1545,SP,17,3653.0,13.941,0.176,4.467,0.067,Problem sellers (act now)
+1547,SP,18,2582.69,16.5,0.167,3.611,0.278,Problem sellers (act now)
+1549,PR,303,45342.59,14.528,0.119,4.165,0.142,Volume leaders
+1552,SP,20,21940.8,11.0,0.25,3.65,0.3,Problem sellers (act now)
+1554,GO,19,1885.09,11.526,0.0,4.316,0.105,Reliable performers
+1555,SP,25,3757.0,13.28,0.12,3.88,0.12,Problem sellers (act now)
+1556,SP,123,5812.37,14.008,0.089,4.171,0.106,Volume leaders
+1558,GO,37,1079.29,13.351,0.054,4.432,0.081,Reliable performers
+1561,RS,52,7389.3,12.75,0.038,4.096,0.096,Volume leaders
+1565,SP,37,2131.18,16.757,0.135,4.0,0.135,Problem sellers (act now)
+1566,SP,55,4616.98,10.727,0.018,4.218,0.145,Reliable performers
+1569,RS,68,17286.28,12.412,0.044,4.254,0.119,Volume leaders
+1570,SP,35,1918.08,12.257,0.086,3.771,0.171,Problem sellers (act now)
+1572,RN,12,5286.0,28.5,0.417,2.667,0.417,Problem sellers (act now)
+1573,SP,189,9111.13,11.381,0.058,4.362,0.09,Volume leaders
+1581,SP,26,3871.12,9.654,0.077,4.192,0.115,Reliable performers
+1582,PR,12,434.51,7.917,0.0,4.667,0.0,Reliable performers
+1583,SP,47,3559.07,14.383,0.191,3.217,0.37,Problem sellers (act now)
+1584,PR,21,7368.89,12.857,0.0,4.524,0.048,Reliable performers
+1587,SP,143,10094.21,11.063,0.133,4.252,0.091,Volume leaders
+1588,PR,11,1638.99,10.091,0.0,4.273,0.091,Reliable performers
+1589,RJ,32,5207.0,10.281,0.031,4.281,0.062,Reliable performers
+1590,RS,17,1622.77,20.471,0.059,4.471,0.059,Problem sellers (act now)
+1591,SP,50,9035.79,12.76,0.08,4.22,0.12,Volume leaders
+1592,RJ,169,10744.26,12.124,0.036,4.036,0.138,Volume leaders
+1593,SP,28,2881.27,9.0,0.036,4.63,0.0,Reliable performers
+1594,SP,12,516.04,10.333,0.083,3.917,0.167,Reliable performers
+1598,PR,25,3335.88,18.36,0.08,3.92,0.08,Problem sellers (act now)
+1600,SP,66,40047.3,13.879,0.061,4.545,0.045,Volume leaders
+1601,PR,53,8112.89,13.981,0.038,4.151,0.132,Volume leaders
+1602,PR,11,309.8,14.091,0.0,3.909,0.182,Reliable performers
+1608,PR,46,7355.8,12.261,0.043,4.391,0.087,Reliable performers
+1609,SP,67,7743.02,21.015,0.134,3.394,0.364,Problem sellers (act now)
+1611,PR,31,845.0,11.774,0.097,4.097,0.129,Reliable performers
+1616,PR,57,2006.85,10.579,0.053,4.281,0.07,Volume leaders
+1618,SP,11,417.47,12.909,0.091,4.182,0.182,Reliable performers
+1619,SP,255,14387.63,12.439,0.102,3.984,0.179,Volume leaders
+1620,RS,11,1512.4,10.818,0.0,3.818,0.182,Reliable performers
+1624,SP,15,1351.9,16.933,0.2,4.067,0.133,Problem sellers (act now)
+1625,SP,44,6378.0,8.068,0.091,4.558,0.047,Reliable performers
+1629,MG,30,934.72,10.067,0.033,4.2,0.167,Reliable performers
+1631,MG,12,2868.8,15.667,0.0,4.083,0.083,Reliable performers
+1635,SP,14,2052.52,11.429,0.071,4.643,0.0,Reliable performers
+1637,SP,17,1572.9,17.059,0.118,4.353,0.059,Problem sellers (act now)
+1638,SP,93,6656.49,12.097,0.086,4.075,0.118,Volume leaders
+1641,PR,23,1619.7,11.739,0.0,4.696,0.043,Reliable performers
+1644,SP,14,1372.97,6.071,0.0,4.5,0.0,Reliable performers
+1647,RS,13,1837.6,10.538,0.154,4.083,0.167,Problem sellers (act now)
+1648,SP,124,40601.53,11.855,0.081,4.254,0.098,Volume leaders
+1654,SP,22,3656.8,11.955,0.091,3.818,0.136,Problem sellers (act now)
+1655,SP,10,938.9,6.7,0.0,4.8,0.0,Reliable performers
+1657,MG,31,3900.09,12.516,0.032,4.1,0.133,Reliable performers
+1660,MG,32,4412.57,7.781,0.031,4.469,0.094,Reliable performers
+1665,SP,411,45389.41,14.022,0.107,3.966,0.182,Volume leaders
+1667,SP,14,1772.45,7.286,0.214,4.5,0.071,Reliable performers
+1670,RJ,12,6988.0,10.75,0.167,4.333,0.167,Reliable performers
+1671,SP,20,2376.0,6.5,0.1,4.3,0.05,Reliable performers
+1679,SP,29,5436.58,13.034,0.0,4.036,0.143,Reliable performers
+1685,SP,377,63785.62,12.637,0.101,4.311,0.096,Volume leaders
+1690,SP,17,1412.53,15.706,0.176,4.0,0.118,Problem sellers (act now)
+1692,SC,112,15680.96,8.857,0.045,3.83,0.214,Volume leaders
+1693,PR,15,11892.0,12.067,0.133,4.2,0.133,Reliable performers
+1695,PR,11,431.9,13.0,0.0,4.455,0.091,Reliable performers
+1696,PR,10,7196.0,7.7,0.0,4.5,0.0,Reliable performers
+1697,SP,16,2708.57,14.125,0.062,4.188,0.062,Reliable performers
+1699,SP,50,4763.02,12.6,0.08,4.18,0.1,Volume leaders
+1702,PR,23,4258.5,10.522,0.043,4.391,0.043,Reliable performers
+1706,SP,50,10309.42,13.62,0.22,3.78,0.24,Problem sellers (act now)
+1707,SP,24,17851.62,16.375,0.375,3.478,0.304,Problem sellers (act now)
+1708,SP,12,2002.0,10.417,0.0,4.417,0.083,Reliable performers
+1709,SP,20,4661.0,9.15,0.2,3.9,0.2,Problem sellers (act now)
+1711,SC,16,2183.95,11.812,0.062,4.188,0.062,Reliable performers
+1714,RS,15,2042.98,15.533,0.0,3.867,0.267,Reliable performers
+1718,SP,43,12441.65,11.093,0.047,4.558,0.07,Reliable performers
+1719,MG,76,15422.8,9.461,0.013,4.605,0.039,Reliable performers
+1721,PR,12,1474.11,7.583,0.0,4.417,0.083,Reliable performers
+1723,SP,24,1696.7,8.75,0.125,4.261,0.087,Reliable performers
+1726,PR,14,6164.9,12.929,0.143,4.929,0.0,Reliable performers
+1728,SP,17,11468.98,23.118,0.294,3.941,0.118,Problem sellers (act now)
+1731,SP,155,32897.0,10.245,0.052,4.039,0.151,Volume leaders
+1737,SP,15,1401.84,8.133,0.2,3.933,0.133,Problem sellers (act now)
+1738,RJ,29,1059.36,11.103,0.034,4.241,0.103,Reliable performers
+1739,SP,26,2217.39,9.885,0.115,4.423,0.077,Reliable performers
+1741,SP,18,2518.9,8.722,0.0,4.056,0.167,Reliable performers
+1743,SP,14,2153.9,19.357,0.286,3.571,0.286,Problem sellers (act now)
+1746,SP,51,2432.48,11.059,0.098,3.922,0.196,Volume leaders
+1748,SP,10,413.88,9.6,0.0,3.9,0.2,Reliable performers
+1751,SP,30,4554.1,10.733,0.1,3.897,0.138,Reliable performers
+1752,PR,18,2101.2,10.056,0.0,4.333,0.111,Reliable performers
+1757,SP,11,3792.0,37.0,0.364,3.273,0.364,Problem sellers (act now)
+1762,SP,40,4260.43,14.4,0.15,3.925,0.175,Problem sellers (act now)
+1766,SP,11,1441.39,10.182,0.091,4.273,0.091,Reliable performers
+1769,SP,22,2868.1,6.045,0.045,4.409,0.091,Reliable performers
+1770,PR,26,5437.8,12.538,0.038,4.615,0.038,Reliable performers
+1772,SP,88,12864.3,16.125,0.136,3.864,0.159,Problem sellers (act now)
+1773,RS,11,1438.11,15.091,0.091,3.364,0.273,Problem sellers (act now)
+1776,SP,15,1581.0,7.8,0.067,4.267,0.067,Reliable performers
+1778,SP,51,4376.08,10.765,0.078,4.373,0.059,Reliable performers
+1782,SP,397,25551.16,8.728,0.108,4.086,0.132,Volume leaders
+1784,SP,83,4483.69,12.048,0.145,4.325,0.096,Volume leaders
+1786,SP,29,5279.49,14.379,0.069,3.966,0.172,Problem sellers (act now)
+1788,RJ,12,728.79,7.333,0.0,4.75,0.0,Reliable performers
+1791,SP,142,14995.15,14.986,0.092,3.972,0.156,Volume leaders
+1792,SP,30,1940.98,12.967,0.1,4.533,0.067,Reliable performers
+1795,DF,12,3990.91,10.083,0.083,4.333,0.083,Reliable performers
+1796,SP,46,3454.64,12.239,0.087,4.022,0.152,Volume leaders
+1797,SP,10,1595.3,13.3,0.0,4.3,0.1,Reliable performers
+1802,SP,56,4222.03,9.732,0.071,4.446,0.054,Reliable performers
+1807,SP,185,45358.27,9.762,0.065,4.313,0.088,Volume leaders
+1809,SP,16,876.7,12.625,0.062,4.267,0.133,Reliable performers
+1812,SP,65,3229.23,9.092,0.123,4.4,0.046,Volume leaders
+1814,SP,118,9334.55,8.568,0.025,4.212,0.106,Volume leaders
+1816,PR,231,31115.48,10.623,0.061,4.422,0.087,Volume leaders
+1817,SP,25,1856.13,9.72,0.0,3.958,0.208,Reliable performers
+1819,RJ,63,8821.0,11.857,0.095,3.984,0.127,Volume leaders
+1821,SP,16,1681.69,10.75,0.125,4.0,0.062,Reliable performers
+1825,MG,12,3879.7,11.25,0.0,4.0,0.083,Reliable performers
+1826,MG,23,13272.7,16.217,0.087,4.478,0.043,Reliable performers
+1828,SP,21,3409.78,12.714,0.095,4.571,0.0,Reliable performers
+1829,SP,48,1805.21,12.021,0.083,4.562,0.042,Reliable performers
+1830,SP,31,701.54,5.387,0.032,4.677,0.0,Reliable performers
+1831,SP,17,1245.42,3.882,0.0,4.824,0.0,Reliable performers
+1833,SP,12,1678.8,13.0,0.333,3.083,0.417,Problem sellers (act now)
+1836,PR,15,5062.0,14.533,0.133,4.333,0.067,Problem sellers (act now)
+1837,SP,299,22132.07,14.395,0.117,3.736,0.226,Volume leaders
+1839,MG,10,1040.2,10.9,0.0,4.5,0.0,Reliable performers
+1844,SP,19,2839.0,4.947,0.053,4.737,0.053,Reliable performers
+1845,SP,48,12206.47,13.021,0.062,3.896,0.167,Volume leaders
+1846,SP,37,3971.8,10.486,0.135,4.324,0.081,Reliable performers
+1847,SP,12,2595.89,10.167,0.0,4.667,0.0,Reliable performers
+1849,PR,91,5643.1,11.923,0.0,4.352,0.077,Volume leaders
+1850,GO,12,799.87,13.917,0.0,3.273,0.273,Problem sellers (act now)
+1856,SP,13,2705.1,14.462,0.0,4.308,0.077,Reliable performers
+1857,SP,12,1458.87,8.0,0.083,4.25,0.083,Reliable performers
+1860,RS,11,14069.63,18.455,0.182,4.273,0.091,Problem sellers (act now)
+1863,SP,15,3100.86,12.667,0.133,4.2,0.133,Problem sellers (act now)
+1864,SP,62,3680.9,7.065,0.032,4.355,0.081,Reliable performers
+1867,SP,24,2241.85,9.792,0.083,4.208,0.125,Reliable performers
+1868,PR,46,4086.12,8.957,0.022,4.244,0.156,Reliable performers
+1869,SP,66,7073.05,4.636,0.212,4.818,0.03,Reliable performers
+1872,SP,30,3008.0,10.433,0.1,4.133,0.133,Reliable performers
+1874,SP,1294,159434.5,10.759,0.077,4.197,0.113,Volume leaders
+1881,SP,60,2704.4,9.267,0.067,4.475,0.051,Reliable performers
+1882,PR,128,21978.97,13.875,0.047,3.441,0.307,Volume leaders
+1885,SP,35,4917.0,6.486,0.086,3.912,0.206,Reliable performers
+1886,SP,97,9845.71,7.639,0.041,4.542,0.042,Volume leaders
+1887,SP,12,1186.6,14.75,0.0,4.273,0.091,Reliable performers
+1889,SP,17,783.29,7.294,0.0,4.824,0.0,Reliable performers
+1891,SP,67,4546.6,8.015,0.03,4.433,0.09,Reliable performers
+1892,SP,22,1743.66,12.727,0.136,3.955,0.136,Problem sellers (act now)
+1893,SP,69,4863.38,11.464,0.101,4.159,0.101,Volume leaders
+1894,RJ,695,107265.3,12.403,0.104,4.299,0.115,Volume leaders
+1896,MG,11,896.8,5.909,0.0,4.545,0.0,Reliable performers
+1897,SP,30,3312.08,11.7,0.167,3.367,0.333,Problem sellers (act now)
+1898,SP,17,426.08,6.882,0.176,4.294,0.118,Reliable performers
+1902,SP,19,2108.19,18.211,0.105,3.368,0.316,Problem sellers (act now)
+1904,PR,232,30769.9,17.659,0.207,3.481,0.29,Problem sellers (act now)
+1905,SP,169,3721.85,13.213,0.118,4.012,0.138,Volume leaders
+1912,SP,70,3745.63,18.229,0.243,3.623,0.275,Problem sellers (act now)
+1913,SP,55,7096.71,8.527,0.0,4.091,0.091,Reliable performers
+1921,SP,30,1205.0,7.533,0.033,4.233,0.133,Reliable performers
+1931,MA,388,36030.99,17.304,0.232,4.018,0.159,Volume leaders
+1932,SP,126,13879.91,12.048,0.135,4.111,0.143,Volume leaders
+1934,PR,88,11935.39,16.875,0.159,4.125,0.159,Problem sellers (act now)
+1935,SP,33,2162.8,13.152,0.152,4.485,0.091,Reliable performers
+1936,RJ,77,13344.33,10.87,0.091,3.895,0.211,Volume leaders
+1939,SP,16,1312.4,13.375,0.125,4.375,0.062,Reliable performers
+1943,SP,12,10141.0,6.583,0.0,4.25,0.167,Reliable performers
+1951,SP,15,1552.0,5.467,0.0,4.714,0.071,Reliable performers
+1954,SP,160,12169.65,9.35,0.069,4.264,0.107,Volume leaders
+1955,PR,101,12727.3,14.851,0.05,4.11,0.15,Volume leaders
+1959,SP,206,27928.77,12.291,0.092,3.843,0.206,Volume leaders
+1960,PR,18,6657.87,14.0,0.056,4.235,0.118,Reliable performers
+1961,SP,113,8988.74,11.717,0.053,4.196,0.125,Volume leaders
+1965,SP,13,1167.66,14.692,0.077,4.077,0.154,Problem sellers (act now)
+1966,SP,28,5406.5,13.607,0.143,4.185,0.148,Problem sellers (act now)
+1967,SP,252,8697.22,10.873,0.036,4.248,0.092,Volume leaders
+1968,SP,39,6111.68,8.769,0.051,4.282,0.103,Reliable performers
+1973,SC,14,1717.49,13.571,0.0,4.143,0.143,Reliable performers
+1974,PE,12,23168.0,14.417,0.083,2.364,0.636,Problem sellers (act now)
+1976,SP,28,3441.53,5.714,0.0,4.643,0.0,Reliable performers
+1980,MG,23,1344.3,8.783,0.0,4.435,0.043,Reliable performers
+1981,SP,130,10744.59,9.869,0.062,4.185,0.123,Volume leaders
+1984,SP,25,4882.65,12.52,0.08,4.16,0.12,Reliable performers
+1985,SP,31,3654.6,9.387,0.032,3.903,0.161,Reliable performers
+1991,PR,42,6285.62,10.833,0.0,4.357,0.095,Reliable performers
+1993,PR,169,56021.58,14.817,0.107,3.904,0.193,Volume leaders
+1994,SP,10,2827.9,22.1,0.3,3.5,0.3,Problem sellers (act now)
+1996,MG,78,12222.68,14.077,0.09,4.167,0.167,Volume leaders
+2002,MG,497,15074.59,14.165,0.036,4.229,0.091,Volume leaders
+2003,SP,122,13218.04,12.648,0.115,4.093,0.161,Volume leaders
+2006,SP,29,3084.05,11.621,0.034,4.414,0.069,Reliable performers
+2007,SP,19,452.2,10.053,0.053,3.947,0.105,Reliable performers
+2009,SP,17,1287.0,11.706,0.176,4.412,0.118,Reliable performers
+2014,SP,76,3925.87,16.079,0.158,3.921,0.224,Problem sellers (act now)
+2016,SP,30,2124.0,9.2,0.033,4.567,0.033,Reliable performers
+2017,SP,15,2073.38,14.133,0.267,3.867,0.2,Problem sellers (act now)
+2018,PR,11,1288.2,6.273,0.0,4.455,0.091,Reliable performers
+2022,SP,35,7041.76,17.829,0.171,3.743,0.2,Problem sellers (act now)
+2024,SP,13,1054.82,13.923,0.077,4.385,0.077,Reliable performers
+2026,SP,221,24180.31,13.407,0.068,3.837,0.199,Volume leaders
+2029,SP,14,1289.77,9.214,0.071,4.214,0.071,Reliable performers
+2033,SP,197,11618.49,8.782,0.025,4.203,0.102,Volume leaders
+2034,SC,13,421.5,12.0,0.0,3.538,0.308,Reliable performers
+2035,SP,50,2844.9,14.48,0.16,4.041,0.163,Problem sellers (act now)
+2036,MG,93,6658.48,14.57,0.097,4.152,0.098,Volume leaders
+2037,SP,198,17074.46,11.051,0.096,4.355,0.081,Volume leaders
+2040,SP,346,44721.84,12.844,0.095,4.13,0.142,Volume leaders
+2041,PR,16,1106.3,16.688,0.0,4.5,0.125,Reliable performers
+2044,SP,39,847.35,12.718,0.051,4.316,0.053,Reliable performers
+2047,SP,73,3741.68,8.315,0.014,4.397,0.068,Reliable performers
+2051,MG,12,1368.5,7.0,0.083,4.75,0.0,Reliable performers
+2054,SP,10,884.3,7.2,0.0,4.8,0.0,Reliable performers
+2055,MG,37,3248.8,7.459,0.027,4.595,0.027,Reliable performers
+2058,SP,67,2690.34,10.896,0.104,3.831,0.2,Volume leaders
+2059,SP,91,4702.99,12.198,0.121,4.165,0.11,Volume leaders
+2063,SP,16,930.9,8.875,0.0,3.125,0.375,Reliable performers
+2071,SP,200,9475.31,9.63,0.07,4.24,0.105,Volume leaders
+2072,SP,105,7147.87,9.467,0.038,4.314,0.095,Volume leaders
+2074,SP,10,607.5,13.7,0.1,3.1,0.4,Problem sellers (act now)
+2075,SP,31,11846.69,10.258,0.032,4.129,0.129,Reliable performers
+2079,SP,42,2026.52,15.548,0.143,4.39,0.049,Problem sellers (act now)
+2085,SP,83,10983.24,14.807,0.181,3.793,0.207,Problem sellers (act now)
+2091,PR,10,1056.9,9.5,0.0,4.5,0.1,Reliable performers
+2097,MG,37,5054.15,12.27,0.108,4.0,0.135,Volume leaders
+2100,MG,10,1999.54,9.6,0.0,4.222,0.111,Reliable performers
+2101,SP,16,4783.99,12.188,0.125,3.938,0.188,Problem sellers (act now)
+2106,RS,51,8921.95,8.078,0.02,4.275,0.137,Reliable performers
+2107,SP,79,14504.2,7.608,0.025,4.615,0.013,Reliable performers
+2108,SP,675,62538.02,13.59,0.058,3.934,0.176,Volume leaders
+2109,SP,11,1210.0,6.909,0.0,4.909,0.0,Reliable performers
+2110,SP,18,7380.0,13.556,0.111,4.222,0.056,Reliable performers
+2111,MG,11,424.0,10.0,0.0,4.818,0.0,Reliable performers
+2112,SP,38,2094.36,7.684,0.026,4.553,0.079,Reliable performers
+2113,SP,92,7234.35,8.565,0.109,4.141,0.141,Volume leaders
+2114,SP,68,12885.34,12.618,0.074,4.254,0.09,Volume leaders
+2115,SP,51,2127.44,10.059,0.078,4.26,0.1,Reliable performers
+2118,SP,81,7715.12,12.531,0.037,4.222,0.099,Volume leaders
+2119,SP,43,2349.5,9.674,0.023,4.349,0.047,Reliable performers
+2122,PR,94,12682.11,10.436,0.011,4.34,0.085,Volume leaders
+2125,RJ,11,1041.3,9.182,0.091,4.273,0.091,Reliable performers
+2130,SP,105,15848.39,12.695,0.067,4.114,0.114,Volume leaders
+2134,SC,12,753.6,14.917,0.0,4.25,0.083,Reliable performers
+2135,RJ,15,2416.0,11.2,0.067,4.533,0.067,Reliable performers
+2136,SP,43,5255.99,12.814,0.047,3.929,0.143,Volume leaders
+2138,SP,13,1361.3,8.923,0.231,4.231,0.154,Problem sellers (act now)
+2139,SP,32,22600.63,10.625,0.094,4.387,0.065,Reliable performers
+2143,SP,92,8908.3,11.685,0.109,4.087,0.163,Volume leaders
+2144,SP,21,4480.6,8.286,0.0,4.095,0.095,Reliable performers
+2145,BA,11,1486.8,8.818,0.0,4.364,0.091,Reliable performers
+2146,SP,20,2495.71,6.9,0.1,4.6,0.0,Reliable performers
+2147,SP,16,793.9,9.625,0.188,4.188,0.125,Problem sellers (act now)
+2148,SP,39,2686.16,8.41,0.103,4.41,0.077,Reliable performers
+2153,SP,35,4150.87,12.429,0.114,3.912,0.147,Problem sellers (act now)
+2158,SP,14,442.04,6.286,0.0,4.286,0.143,Reliable performers
+2159,SP,84,3983.05,9.393,0.095,4.12,0.193,Volume leaders
+2161,SP,96,8726.79,16.51,0.26,3.031,0.406,Problem sellers (act now)
+2170,MG,51,4845.2,15.333,0.118,4.2,0.12,Problem sellers (act now)
+2173,PR,23,7198.8,10.826,0.043,4.318,0.0,Reliable performers
+2174,PR,34,5937.13,12.235,0.088,4.412,0.088,Reliable performers
+2175,SP,20,495.67,10.5,0.0,4.45,0.05,Reliable performers
+2177,SP,36,5549.6,8.917,0.111,4.472,0.056,Reliable performers
+2178,MG,17,2606.1,11.176,0.0,4.176,0.118,Reliable performers
+2182,SP,36,6271.9,9.833,0.0,4.4,0.086,Reliable performers
+2185,SP,10,1886.1,13.4,0.1,3.8,0.2,Problem sellers (act now)
+2187,SC,72,17640.24,14.083,0.042,4.528,0.056,Volume leaders
+2188,SP,79,5203.42,9.722,0.089,4.025,0.152,Volume leaders
+2192,SC,92,58991.8,18.424,0.12,3.946,0.196,Problem sellers (act now)
+2195,SP,13,1676.88,12.231,0.077,4.231,0.154,Reliable performers
+2196,SP,16,3286.69,7.938,0.125,4.75,0.0,Reliable performers
+2197,SP,50,10658.24,12.7,0.12,3.917,0.167,Problem sellers (act now)
+2198,SP,26,4097.1,9.462,0.038,4.154,0.115,Reliable performers
+2199,SP,13,6872.7,22.154,0.231,2.917,0.5,Problem sellers (act now)
+2201,SP,28,3727.19,10.393,0.107,4.357,0.143,Reliable performers
+2202,PR,15,2802.8,13.467,0.133,4.133,0.067,Problem sellers (act now)
+2203,SP,19,2192.0,9.158,0.053,4.105,0.158,Reliable performers
+2206,SP,102,10125.01,8.216,0.02,4.431,0.078,Volume leaders
+2207,SP,60,5668.61,9.417,0.033,4.397,0.052,Reliable performers
+2208,SP,1133,139672.79,10.769,0.06,4.296,0.093,Volume leaders
+2210,SP,63,12630.0,12.127,0.0,4.429,0.095,Reliable performers
+2211,SP,74,3372.98,17.419,0.203,3.849,0.178,Problem sellers (act now)
+2216,MG,222,10261.28,10.595,0.018,4.479,0.041,Volume leaders
+2217,SP,15,629.85,14.933,0.2,3.733,0.2,Problem sellers (act now)
+2219,SP,12,521.7,9.667,0.167,4.75,0.0,Reliable performers
+2221,SP,45,8382.9,13.911,0.111,3.844,0.2,Problem sellers (act now)
+2223,SP,32,3819.97,13.094,0.062,4.156,0.125,Reliable performers
+2225,SP,10,392.33,12.7,0.2,4.7,0.0,Reliable performers
+2226,SP,56,8633.99,13.446,0.143,3.909,0.218,Problem sellers (act now)
+2227,SC,77,39385.0,24.273,0.221,3.395,0.355,Problem sellers (act now)
+2233,PR,46,13345.7,19.522,0.174,3.489,0.333,Problem sellers (act now)
+2234,RJ,18,1150.57,11.278,0.056,4.5,0.056,Reliable performers
+2236,PR,10,674.26,10.4,0.0,4.4,0.1,Reliable performers
+2242,RJ,165,79292.7,11.43,0.079,4.442,0.073,Volume leaders
+2244,PR,29,3905.05,12.759,0.069,4.345,0.069,Reliable performers
+2246,SP,136,3965.86,9.25,0.081,3.691,0.272,Volume leaders
+2248,SC,18,5188.99,26.167,0.278,4.111,0.111,Problem sellers (act now)
+2249,SP,66,20650.09,11.152,0.03,3.985,0.167,Volume leaders
+2252,SP,34,2642.5,15.206,0.206,4.0,0.147,Problem sellers (act now)
+2256,SP,69,2964.4,10.667,0.029,4.449,0.058,Volume leaders
+2258,SP,146,6838.71,10.301,0.048,3.74,0.212,Volume leaders
+2259,PR,23,6615.58,13.783,0.043,4.091,0.136,Reliable performers
+2261,SP,15,1199.4,7.467,0.0,4.4,0.067,Reliable performers
+2263,MG,21,9812.98,12.952,0.095,3.429,0.381,Problem sellers (act now)
+2265,PR,13,1662.6,22.462,0.308,3.538,0.231,Problem sellers (act now)
+2268,SP,373,47492.45,15.863,0.166,3.986,0.16,Volume leaders
+2269,SP,38,7192.23,23.711,0.158,3.816,0.211,Problem sellers (act now)
+2273,SP,17,1475.64,8.824,0.059,4.529,0.059,Reliable performers
+2274,SP,48,6513.6,10.021,0.021,4.106,0.149,Reliable performers
+2275,SP,20,1775.95,13.25,0.1,4.35,0.05,Reliable performers
+2276,SP,10,1370.0,8.5,0.0,4.5,0.0,Reliable performers
+2280,SP,66,4449.51,13.121,0.167,3.246,0.385,Problem sellers (act now)
+2282,PR,10,2184.0,10.1,0.0,4.222,0.222,Reliable performers
+2283,SP,11,722.5,18.0,0.364,3.545,0.273,Problem sellers (act now)
+2284,SP,42,3568.76,7.571,0.214,3.659,0.22,Problem sellers (act now)
+2286,MG,97,6367.4,10.794,0.052,4.381,0.041,Volume leaders
+2288,BA,16,8299.04,14.25,0.062,4.688,0.0,Reliable performers
+2289,SC,19,643.8,16.526,0.0,3.842,0.211,Problem sellers (act now)
+2291,SP,73,3496.39,9.849,0.055,4.342,0.068,Volume leaders
+2292,SP,10,2588.9,9.4,0.1,4.2,0.2,Reliable performers
+2297,RJ,106,8239.07,15.509,0.123,3.846,0.212,Volume leaders
+2300,MG,31,3230.6,8.935,0.0,4.484,0.065,Reliable performers
+2305,SP,68,11406.8,20.838,0.059,3.529,0.235,Problem sellers (act now)
+2311,SP,11,951.7,8.182,0.0,4.727,0.0,Reliable performers
+2313,PR,94,11088.24,11.213,0.043,4.366,0.075,Volume leaders
+2314,SP,23,1354.09,8.913,0.0,4.652,0.043,Reliable performers
+2315,SP,13,623.81,7.923,0.0,4.231,0.077,Reliable performers
+2321,SP,195,24978.58,9.21,0.067,4.467,0.046,Volume leaders
+2322,DF,171,7961.71,10.865,0.076,3.895,0.187,Volume leaders
+2323,SP,22,4906.99,13.045,0.091,4.409,0.045,Reliable performers
+2324,SC,45,13685.71,11.333,0.022,4.318,0.068,Reliable performers
+2329,SP,161,26133.97,10.491,0.099,4.292,0.106,Volume leaders
+2330,SP,16,2473.69,10.062,0.062,4.25,0.125,Reliable performers
+2337,SP,28,835.0,7.179,0.214,4.0,0.179,Problem sellers (act now)
+2339,SP,17,1486.77,18.176,0.176,4.118,0.176,Problem sellers (act now)
+2341,SP,320,111427.62,11.119,0.062,4.022,0.19,Volume leaders
+2342,RJ,12,885.0,7.833,0.0,3.833,0.25,Reliable performers
+2346,SP,1053,93453.4,13.109,0.06,4.208,0.1,Volume leaders
+2348,RS,16,822.58,8.75,0.0,4.625,0.0,Reliable performers
+2349,SC,170,15407.99,11.776,0.035,4.276,0.106,Volume leaders
+2351,SP,10,728.28,4.3,0.0,4.8,0.0,Reliable performers
+2352,PR,32,6769.95,16.219,0.094,4.375,0.062,Problem sellers (act now)
+2356,RJ,28,2154.53,10.607,0.143,4.286,0.107,Reliable performers
+2357,SP,79,4905.76,11.987,0.076,4.628,0.038,Volume leaders
+2358,PR,77,6289.1,13.818,0.052,4.312,0.078,Volume leaders
+2364,SP,106,2877.3,10.491,0.066,3.943,0.16,Volume leaders
+2365,PR,26,5025.4,17.615,0.192,3.615,0.269,Problem sellers (act now)
+2368,SP,129,4883.49,12.442,0.109,3.945,0.156,Volume leaders
+2370,SP,33,1653.2,12.061,0.061,3.394,0.303,Problem sellers (act now)
+2372,RJ,35,13332.09,10.971,0.057,4.343,0.086,Reliable performers
+2378,SP,22,4660.1,9.545,0.0,3.773,0.227,Reliable performers
+2379,SP,40,7355.0,18.775,0.05,4.25,0.075,Problem sellers (act now)
+2380,MT,43,4774.32,13.349,0.047,4.349,0.023,Reliable performers
+2383,SP,28,1979.4,11.643,0.036,4.643,0.0,Reliable performers
+2385,SP,33,927.93,6.091,0.0,4.576,0.061,Reliable performers
+2386,SC,105,5570.13,10.533,0.01,4.337,0.077,Volume leaders
+2387,SP,113,51232.78,11.265,0.106,4.274,0.106,Volume leaders
+2389,SP,121,17479.36,7.413,0.05,4.429,0.101,Volume leaders
+2390,PR,10,696.6,7.0,0.0,4.6,0.0,Reliable performers
+2392,SP,257,8666.28,8.171,0.058,4.164,0.121,Volume leaders
+2393,PR,27,7028.38,12.074,0.037,4.0,0.148,Reliable performers
+2394,SP,456,29714.9,11.632,0.055,4.139,0.126,Volume leaders
+2398,SP,90,17942.8,12.644,0.1,4.472,0.079,Volume leaders
+2400,PR,11,2236.3,12.636,0.091,3.909,0.182,Problem sellers (act now)
+2402,SP,51,12085.7,12.863,0.059,3.98,0.16,Volume leaders
+2403,MG,87,3689.35,11.207,0.069,4.477,0.012,Volume leaders
+2408,SP,24,3181.3,14.667,0.125,3.833,0.167,Problem sellers (act now)
+2411,SP,20,230.74,8.05,0.0,4.25,0.15,Reliable performers
+2412,MG,35,5964.6,9.314,0.0,4.057,0.143,Reliable performers
+2414,SP,41,4929.4,17.585,0.317,3.415,0.293,Problem sellers (act now)
+2417,SP,15,1078.3,15.333,0.2,4.4,0.133,Problem sellers (act now)
+2429,SP,29,3146.0,11.483,0.103,4.0,0.143,Reliable performers
+2440,PR,14,978.9,10.0,0.0,4.429,0.0,Reliable performers
+2442,MG,147,14603.45,10.245,0.034,4.5,0.068,Volume leaders
+2445,MG,36,3529.9,12.583,0.028,4.222,0.111,Reliable performers
+2451,SP,27,1146.2,15.37,0.148,4.346,0.077,Problem sellers (act now)
+2453,SP,10,317.2,6.1,0.0,4.9,0.0,Reliable performers
+2454,BA,21,17522.0,9.143,0.0,4.476,0.048,Reliable performers
+2455,CE,25,2600.32,18.84,0.16,4.56,0.08,Problem sellers (act now)
+2461,SC,65,16320.99,10.492,0.015,4.446,0.092,Reliable performers
+2462,RS,100,12410.14,8.93,0.03,4.636,0.03,Volume leaders
+2463,MG,15,1551.84,15.4,0.067,4.467,0.133,Reliable performers
+2464,SP,1721,194721.01,14.103,0.112,3.881,0.177,Volume leaders
+2466,PR,18,363.74,21.0,0.111,4.056,0.167,Problem sellers (act now)
+2468,SP,41,6049.0,16.976,0.098,4.15,0.1,Problem sellers (act now)
+2469,SP,24,7678.6,7.167,0.042,4.5,0.083,Reliable performers
+2470,SP,12,2381.0,17.25,0.167,4.25,0.083,Problem sellers (act now)
+2477,SP,15,2124.8,12.933,0.4,3.733,0.267,Problem sellers (act now)
+2480,RJ,262,39492.98,14.317,0.103,4.08,0.145,Volume leaders
+2485,SP,56,7910.84,11.607,0.054,4.304,0.107,Volume leaders
+2486,PR,11,926.74,8.818,0.0,3.727,0.182,Reliable performers
+2489,SP,45,4162.74,11.244,0.022,4.523,0.068,Reliable performers
+2492,SP,147,44007.01,15.912,0.129,4.224,0.122,Volume leaders
+2494,SP,376,53826.9,13.519,0.096,4.198,0.118,Volume leaders
+2496,PR,17,1691.47,12.941,0.059,4.706,0.059,Reliable performers
+2497,SP,171,10794.53,9.696,0.053,4.065,0.149,Volume leaders
+2499,SP,31,3578.63,13.194,0.097,3.933,0.133,Problem sellers (act now)
+2506,SP,11,918.9,11.727,0.0,4.455,0.0,Reliable performers
+2507,SP,99,13855.64,14.111,0.071,4.112,0.112,Volume leaders
+2511,PR,61,2442.7,14.836,0.049,4.508,0.049,Volume leaders
+2515,SP,11,3739.87,12.545,0.273,3.909,0.182,Problem sellers (act now)
+2520,SP,25,1903.9,8.16,0.0,4.4,0.04,Reliable performers
+2521,MG,99,5783.45,16.162,0.081,4.062,0.155,Volume leaders
+2524,RS,19,8373.0,9.947,0.053,4.056,0.167,Reliable performers
+2526,SP,19,378.8,12.105,0.053,4.0,0.158,Reliable performers
+2527,MG,30,1853.79,16.5,0.133,4.071,0.143,Problem sellers (act now)
+2529,PR,11,1273.9,10.455,0.0,4.0,0.182,Reliable performers
+2530,SP,52,2052.7,7.577,0.077,3.942,0.173,Volume leaders
+2532,MG,24,1185.6,12.958,0.083,4.087,0.13,Reliable performers
+2533,MG,13,1341.9,16.692,0.308,4.077,0.231,Problem sellers (act now)
+2547,SC,17,2708.44,8.412,0.059,4.471,0.059,Reliable performers
+2550,SP,14,470.0,7.714,0.214,4.643,0.071,Reliable performers
+2551,CE,14,7846.0,13.429,0.0,4.5,0.071,Reliable performers
+2554,PR,44,3089.92,8.75,0.0,4.409,0.068,Reliable performers
+2555,SP,137,9010.3,13.65,0.117,4.052,0.133,Volume leaders
+2556,RS,14,858.2,8.143,0.0,4.714,0.0,Reliable performers
+2559,RS,11,2963.78,11.545,0.182,4.273,0.0,Problem sellers (act now)
+2560,SP,99,7782.99,10.778,0.081,4.51,0.061,Volume leaders
+2562,SP,85,9771.5,9.435,0.047,4.119,0.155,Volume leaders
+2563,SP,21,2058.1,10.143,0.048,4.238,0.095,Reliable performers
+2564,SP,15,2265.7,7.6,0.067,4.733,0.0,Reliable performers
+2565,SP,15,1019.2,5.4,0.0,4.667,0.067,Reliable performers
+2574,SP,151,21213.2,13.96,0.152,4.147,0.12,Volume leaders
+2576,SP,29,1400.0,7.931,0.069,4.621,0.069,Reliable performers
+2577,SP,50,12558.0,11.82,0.08,4.16,0.12,Volume leaders
+2579,SP,12,1649.4,25.833,0.417,3.0,0.333,Problem sellers (act now)
+2583,SP,86,29006.18,12.081,0.14,4.226,0.083,Volume leaders
+2584,MG,45,5040.5,14.978,0.044,4.273,0.091,Volume leaders
+2585,PR,19,1284.4,11.474,0.053,4.105,0.158,Reliable performers
+2596,SP,123,5901.16,8.163,0.033,3.984,0.148,Volume leaders
+2600,SP,36,2776.18,6.833,0.028,4.639,0.028,Reliable performers
+2603,PR,38,29180.19,10.921,0.026,4.395,0.053,Reliable performers
+2613,SP,13,874.78,8.615,0.077,4.538,0.077,Reliable performers
+2616,RS,19,3706.1,13.842,0.263,4.053,0.158,Problem sellers (act now)
+2618,SP,1114,225000.34,14.655,0.117,4.17,0.125,Volume leaders
+2620,SP,12,10173.11,8.333,0.0,4.333,0.083,Reliable performers
+2622,SP,221,5820.9,14.973,0.104,4.128,0.1,Volume leaders
+2627,SP,10,371.5,10.3,0.2,4.5,0.1,Reliable performers
+2633,SP,17,4849.58,10.412,0.059,3.882,0.235,Reliable performers
+2635,PR,17,2500.9,9.353,0.0,3.941,0.118,Reliable performers
+2636,MG,122,5667.55,9.492,0.041,4.516,0.041,Volume leaders
+2637,SP,10,600.5,5.0,0.1,4.8,0.0,Reliable performers
+2641,PR,29,9445.6,14.483,0.103,4.414,0.069,Reliable performers
+2643,SP,27,8699.9,13.852,0.074,3.778,0.185,Problem sellers (act now)
+2644,SP,23,2580.0,13.565,0.087,3.652,0.217,Problem sellers (act now)
+2645,SP,34,3507.3,13.588,0.235,3.882,0.176,Problem sellers (act now)
+2646,RJ,12,7079.0,11.833,0.0,4.333,0.083,Reliable performers
+2648,SP,16,1289.6,9.312,0.0,4.25,0.062,Reliable performers
+2649,SP,362,43186.79,12.552,0.047,4.233,0.116,Volume leaders
+2652,SP,157,2545.31,9.911,0.032,4.219,0.103,Volume leaders
+2655,SP,141,6696.64,9.631,0.021,4.262,0.099,Volume leaders
+2656,SP,11,2085.15,7.455,0.091,4.364,0.0,Reliable performers
+2659,SC,13,1859.18,17.308,0.308,3.923,0.231,Problem sellers (act now)
+2662,SP,30,2694.7,10.7,0.033,4.167,0.1,Reliable performers
+2663,DF,30,9385.7,13.4,0.033,4.2,0.1,Reliable performers
+2664,SP,62,15898.29,12.71,0.097,4.032,0.177,Volume leaders
+2666,PR,31,2718.0,14.355,0.032,4.097,0.097,Reliable performers
+2667,SP,12,1804.6,7.583,0.0,4.25,0.083,Reliable performers
+2670,RJ,64,12203.4,12.375,0.109,4.206,0.127,Volume leaders
+2674,SP,77,6398.7,12.494,0.117,4.039,0.143,Volume leaders
+2676,SP,41,5479.06,11.073,0.146,4.317,0.024,Volume leaders
+2679,SP,12,637.7,11.75,0.083,4.083,0.083,Reliable performers
+2681,SP,126,10746.69,10.675,0.103,4.151,0.111,Volume leaders
+2683,SP,12,1642.0,13.583,0.083,4.417,0.0,Reliable performers
+2684,SP,12,1106.8,10.333,0.0,4.417,0.083,Reliable performers
+2685,SP,12,919.3,12.167,0.167,3.667,0.25,Problem sellers (act now)
+2686,BA,57,12656.33,15.544,0.158,3.93,0.193,Problem sellers (act now)
+2687,SP,26,6494.9,11.538,0.115,4.577,0.038,Reliable performers
+2688,MG,15,2755.5,13.533,0.067,3.733,0.267,Problem sellers (act now)
+2690,RS,13,1977.0,14.385,0.308,4.154,0.077,Problem sellers (act now)
+2693,SP,12,651.04,11.25,0.083,4.167,0.167,Reliable performers
+2694,SC,61,6417.06,10.508,0.0,4.41,0.049,Reliable performers
+2695,SP,48,2788.32,13.542,0.062,4.188,0.125,Volume leaders
+2696,SP,19,1622.1,11.789,0.0,4.053,0.158,Reliable performers
+2697,PR,12,2738.8,16.0,0.167,4.5,0.083,Problem sellers (act now)
+2698,SP,27,16040.84,13.556,0.111,4.333,0.074,Reliable performers
+2699,SP,21,728.98,10.095,0.048,4.444,0.056,Reliable performers
+2707,RS,11,649.53,12.636,0.091,4.091,0.091,Reliable performers
+2709,PR,10,685.29,11.0,0.0,4.7,0.0,Reliable performers
+2711,MG,11,8959.89,10.636,0.0,4.0,0.1,Reliable performers
+2713,MG,41,15248.8,16.39,0.098,4.2,0.15,Problem sellers (act now)
+2715,SP,10,587.69,5.5,0.0,4.1,0.2,Reliable performers
+2718,SP,16,1078.87,4.375,0.0,4.125,0.125,Reliable performers
+2719,PR,53,14438.84,12.774,0.019,4.566,0.038,Reliable performers
+2721,SP,893,137795.49,12.006,0.103,4.024,0.165,Volume leaders
+2724,SP,13,1798.61,3.923,0.0,4.462,0.077,Reliable performers
+2725,SP,84,3748.35,13.298,0.179,3.988,0.19,Problem sellers (act now)
+2730,PR,32,3746.4,13.406,0.031,3.839,0.194,Volume leaders
+2735,RJ,17,2072.9,8.824,0.059,4.706,0.059,Reliable performers
+2738,RJ,11,1664.71,17.091,0.182,3.818,0.273,Problem sellers (act now)
+2742,PR,90,3380.49,13.233,0.1,4.273,0.114,Volume leaders
+2744,SP,122,21068.61,11.32,0.066,4.303,0.066,Volume leaders
+2747,MG,700,99607.34,13.21,0.057,4.277,0.095,Volume leaders
+2755,SP,25,2726.74,14.08,0.16,3.88,0.16,Problem sellers (act now)
+2760,SP,329,6342.88,13.143,0.079,4.046,0.138,Volume leaders
+2761,SP,16,2761.4,11.625,0.125,4.188,0.062,Reliable performers
+2768,SC,10,2382.5,11.6,0.0,4.5,0.1,Reliable performers
+2771,PR,25,1883.78,9.84,0.0,4.36,0.08,Reliable performers
+2772,SP,24,1171.16,10.792,0.125,3.913,0.217,Problem sellers (act now)
+2774,SP,89,7937.88,9.034,0.011,4.517,0.023,Volume leaders
+2775,SP,29,2203.7,13.138,0.172,3.586,0.31,Problem sellers (act now)
+2777,PR,80,11832.39,16.9,0.05,4.012,0.162,Volume leaders
+2778,SP,44,3124.47,19.091,0.205,3.864,0.182,Problem sellers (act now)
+2785,SP,13,303.7,6.462,0.077,4.538,0.0,Reliable performers
+2786,PR,12,2752.5,17.333,0.167,4.333,0.083,Problem sellers (act now)
+2791,SP,14,3464.9,11.286,0.214,4.071,0.214,Problem sellers (act now)
+2794,SP,11,588.0,4.636,0.091,4.636,0.0,Reliable performers
+2795,SP,11,1440.0,8.091,0.091,4.909,0.0,Reliable performers
+2796,SP,129,8967.3,11.217,0.039,4.227,0.125,Volume leaders
+2797,SP,21,1218.78,9.81,0.0,4.286,0.095,Reliable performers
+2803,SP,115,12825.39,16.904,0.157,3.816,0.228,Problem sellers (act now)
+2808,SP,154,11386.09,9.916,0.065,4.052,0.169,Volume leaders
+2809,SP,400,33957.06,12.888,0.122,3.703,0.227,Volume leaders
+2810,SP,23,3717.0,10.087,0.087,4.522,0.087,Reliable performers
+2812,SP,22,3739.78,10.818,0.136,4.182,0.136,Reliable performers
+2814,PR,25,3187.1,10.12,0.0,4.48,0.08,Reliable performers
+2815,PR,29,5028.19,8.828,0.0,4.586,0.034,Reliable performers
+2816,SP,14,1188.23,10.0,0.071,3.786,0.214,Reliable performers
+2817,RJ,44,3997.16,8.705,0.114,4.25,0.114,Reliable performers
+2819,SP,98,32862.02,10.367,0.031,4.144,0.103,Volume leaders
+2824,SP,67,2284.06,7.985,0.104,4.373,0.134,Volume leaders
+2827,SP,11,518.9,8.818,0.0,4.273,0.091,Reliable performers
+2830,RN,20,782.0,4.3,0.0,4.95,0.0,Reliable performers
+2833,SP,11,2636.74,15.091,0.182,4.364,0.091,Problem sellers (act now)
+2834,SP,39,3486.3,12.462,0.077,4.205,0.128,Reliable performers
+2839,RS,22,3935.6,6.455,0.0,4.81,0.0,Reliable performers
+2842,DF,24,1466.71,16.958,0.167,4.417,0.083,Problem sellers (act now)
+2845,SP,29,1820.33,12.483,0.103,3.862,0.172,Problem sellers (act now)
+2846,SP,13,1267.39,11.538,0.077,4.769,0.0,Reliable performers
+2848,PR,72,9320.98,12.375,0.056,4.314,0.071,Volume leaders
+2850,GO,53,7876.0,13.604,0.038,4.302,0.094,Volume leaders
+2851,SP,649,49779.69,9.43,0.052,4.289,0.09,Volume leaders
+2854,MG,62,2750.5,12.355,0.048,4.371,0.113,Volume leaders
+2855,SP,15,1444.87,14.467,0.067,3.933,0.2,Problem sellers (act now)
+2858,SP,21,1584.79,13.571,0.143,4.143,0.19,Problem sellers (act now)
+2860,PR,16,1872.79,12.25,0.062,4.125,0.125,Reliable performers
+2864,SP,108,12544.34,15.009,0.222,2.393,0.598,Problem sellers (act now)
+2865,DF,10,677.16,7.1,0.0,4.7,0.0,Reliable performers
+2871,SP,64,5077.8,5.359,0.031,4.683,0.032,Reliable performers
+2875,SP,24,3767.29,10.292,0.042,4.375,0.083,Reliable performers
+2877,SP,52,24034.03,8.212,0.0,4.365,0.077,Reliable performers
+2879,SP,68,7342.28,9.706,0.059,4.338,0.088,Volume leaders
+2880,SP,14,778.9,3.714,0.143,4.643,0.071,Reliable performers
+2881,PR,14,1340.6,6.286,0.071,4.462,0.077,Reliable performers
+2883,MG,13,2113.7,17.0,0.077,3.769,0.231,Problem sellers (act now)
+2884,GO,11,4278.75,15.182,0.0,3.727,0.273,Problem sellers (act now)
+2886,RJ,46,6574.19,10.022,0.022,4.804,0.022,Reliable performers
+2887,GO,11,1993.99,18.364,0.091,4.545,0.0,Problem sellers (act now)
+2889,SP,17,9412.6,13.824,0.0,3.824,0.294,Reliable performers
+2892,SP,56,48098.99,22.696,0.089,4.339,0.089,Problem sellers (act now)
+2893,DF,12,4552.0,10.0,0.0,5.0,0.0,Reliable performers
+2900,SP,13,2245.0,13.385,0.154,4.077,0.154,Problem sellers (act now)
+2909,SP,311,29998.33,14.27,0.109,3.812,0.197,Volume leaders
+2915,SP,20,712.95,7.6,0.05,4.6,0.05,Reliable performers
+2918,SP,16,3749.0,9.938,0.125,4.125,0.188,Reliable performers
+2922,SP,93,12150.64,8.86,0.032,4.312,0.086,Volume leaders
+2923,SP,15,2025.79,9.6,0.067,4.2,0.133,Reliable performers
+2927,SP,63,4338.98,13.635,0.254,3.937,0.175,Problem sellers (act now)
+2931,SP,50,1654.36,8.88,0.04,4.327,0.102,Reliable performers
+2932,SP,22,1712.0,14.318,0.136,4.0,0.19,Problem sellers (act now)
+2933,MG,96,13406.69,13.646,0.042,4.284,0.084,Volume leaders
+2937,SP,25,2478.19,5.52,0.04,4.44,0.08,Reliable performers
+2938,SP,20,4196.8,9.05,0.05,4.25,0.05,Reliable performers
+2939,SP,31,5939.74,13.0,0.032,4.194,0.065,Reliable performers
+2945,RJ,30,50628.9,13.067,0.1,4.167,0.133,Reliable performers
+2946,SP,13,361.91,10.615,0.154,4.077,0.154,Problem sellers (act now)
+2947,SP,60,4518.5,9.583,0.133,4.167,0.133,Volume leaders
+2948,GO,19,2574.75,10.263,0.0,4.368,0.0,Reliable performers
+2949,SP,17,2339.62,4.765,0.0,3.529,0.294,Reliable performers
+2951,SC,12,11062.0,16.083,0.167,4.333,0.083,Problem sellers (act now)
+2953,ES,11,829.76,9.636,0.091,3.818,0.182,Reliable performers
+2955,RJ,10,1359.0,11.9,0.1,4.3,0.1,Reliable performers
+2956,RJ,493,120665.09,11.341,0.067,4.295,0.105,Volume leaders
+2959,SP,45,3886.0,7.156,0.0,3.733,0.2,Reliable performers
+2961,MG,42,6634.9,9.81,0.024,4.143,0.143,Reliable performers
+2962,PR,22,2791.28,12.045,0.045,4.091,0.136,Reliable performers
+2963,PR,47,16882.31,12.681,0.128,3.894,0.191,Problem sellers (act now)
+2964,PR,47,6178.21,11.489,0.021,4.17,0.149,Reliable performers
+2965,PR,26,2149.87,9.577,0.038,4.52,0.04,Reliable performers
+2967,SP,105,31357.75,13.01,0.076,4.404,0.067,Volume leaders
+2974,SP,203,9104.2,10.069,0.099,3.642,0.259,Volume leaders
+2983,MG,38,4180.39,9.079,0.026,4.447,0.053,Reliable performers
+2987,DF,34,7574.0,9.941,0.029,4.353,0.059,Reliable performers
+2988,SP,12,243.9,15.917,0.25,4.083,0.167,Problem sellers (act now)
+2990,MG,149,14282.2,10.906,0.074,4.52,0.047,Volume leaders
+2992,MG,57,13100.31,12.123,0.158,4.228,0.14,Volume leaders
+2996,SP,53,8110.14,7.623,0.057,4.321,0.094,Reliable performers
+2997,SP,365,22971.74,13.145,0.115,3.936,0.169,Volume leaders
+2999,SP,22,3388.39,10.545,0.091,3.727,0.227,Problem sellers (act now)
+3002,SP,16,909.0,14.812,0.188,4.312,0.0,Problem sellers (act now)
+3006,MG,14,7058.0,19.286,0.143,3.857,0.143,Problem sellers (act now)
+3010,SP,33,3939.49,9.364,0.121,4.0,0.156,Reliable performers
+3011,ES,25,4353.9,13.88,0.12,4.24,0.08,Problem sellers (act now)
+3013,MG,41,4782.16,10.78,0.049,4.293,0.098,Reliable performers
+3018,SP,11,12228.76,17.636,0.091,3.727,0.182,Problem sellers (act now)
+3022,SP,28,4284.0,7.821,0.107,4.321,0.071,Reliable performers
+3027,SP,247,54580.18,13.745,0.085,4.253,0.11,Volume leaders
+3028,PR,36,5849.66,15.083,0.139,3.889,0.222,Problem sellers (act now)
+3029,MG,43,3052.31,14.279,0.047,4.093,0.07,Volume leaders
+3032,SP,35,3957.5,16.057,0.171,4.294,0.118,Problem sellers (act now)
+3038,RJ,23,3182.0,13.0,0.043,3.957,0.174,Reliable performers
+3041,RS,10,4327.0,14.2,0.1,3.9,0.2,Problem sellers (act now)
+3047,BA,34,4607.81,12.118,0.029,4.588,0.029,Reliable performers
+3049,PR,26,9070.0,9.577,0.115,4.346,0.077,Reliable performers
+3052,RJ,37,4460.34,13.162,0.162,3.833,0.194,Problem sellers (act now)
+3053,GO,65,10056.65,14.292,0.015,4.492,0.092,Volume leaders
+3054,SP,20,15081.44,14.6,0.0,4.35,0.05,Reliable performers
+3056,MG,25,1733.75,14.0,0.12,3.88,0.24,Problem sellers (act now)
+3059,SP,30,12141.0,31.3,0.267,4.033,0.133,Problem sellers (act now)
+3061,MG,12,3109.06,10.583,0.0,4.833,0.0,Reliable performers
+3064,MG,38,1864.1,11.211,0.079,4.211,0.132,Reliable performers
+3068,RJ,16,776.56,7.938,0.0,4.562,0.0,Reliable performers
+3069,SP,12,1641.9,8.667,0.0,4.583,0.0,Reliable performers
+3070,SP,32,6419.08,8.219,0.031,3.531,0.25,Reliable performers
+3076,SP,259,36283.73,7.645,0.085,4.366,0.089,Volume leaders
+3089,SP,19,7751.95,15.316,0.158,4.0,0.105,Problem sellers (act now)
+3092,SC,10,889.0,12.7,0.2,4.1,0.1,Problem sellers (act now)

@@ -1,0 +1,4 @@
+segment,sellers,orders,revenue,avg_orders_per_seller,avg_delivery_days,late_rate,avg_review_score,bad_review_rate,share_of_sellers,share_of_orders,share_of_revenue
+Problem sellers (act now),271,8224,1453672.42,30.347,15.916,0.166,3.839,0.204,0.222,0.091,0.122
+Volume leaders,358,67630,8113166.55,188.911,11.816,0.073,4.174,0.123,0.294,0.749,0.679
+Reliable performers,589,14384,2389876.76,24.421,9.773,0.045,4.367,0.083,0.484,0.159,0.2

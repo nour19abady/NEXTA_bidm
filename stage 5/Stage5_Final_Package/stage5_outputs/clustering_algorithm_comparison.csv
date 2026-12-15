@@ -1,0 +1,4 @@
+,silhouette,davies_bouldin,calinski_harabasz,smallest_cluster
+K-Means,0.265,1.201,495.231,271.0
+Hierarchical (Ward),0.244,1.196,417.518,222.0
+Gaussian Mixture,0.194,1.551,319.859,176.0
